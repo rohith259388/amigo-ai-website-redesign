@@ -1,6 +1,6 @@
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
-import { useIsDesktop } from "@/hooks/useMediaQuery";
+import { useIsDesktop, useReducedMotion } from "@/hooks/useMediaQuery";
 import { EASE, SPRING } from "@/lib/motion";
 import { cn } from "@/utils/cn";
 import amigoMonogram from "@/assets/amigo-monogram.webp";

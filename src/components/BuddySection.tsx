@@ -1,6 +1,7 @@
-import { AnimatePresence, motion, useInView, useReducedMotion } from "framer-motion";
+import { AnimatePresence, motion, useInView } from "framer-motion";
 import { Image as ImageIcon, MessageSquare, Mic, Minus, Play, Sparkles, X } from "lucide-react";
 import { useRef } from "react";
+import { useReducedMotion } from "@/hooks/useMediaQuery";
 import { useSequence } from "@/hooks/useSequence";
 import { EASE, SPRING } from "@/lib/motion";
 import { cn } from "@/utils/cn";

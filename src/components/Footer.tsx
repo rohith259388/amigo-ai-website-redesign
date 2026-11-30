@@ -103,7 +103,7 @@ export function Footer() {
         </div>
 
         <div className="mt-16 flex flex-col items-start justify-between gap-6 border-t border-white/10 pt-8 sm:flex-row sm:items-center">
-          <p className="text-[13px] text-white/40">© {new Date().getFullYear()} Amigo. Small steps. Big future.</p>
+          <p suppressHydrationWarning className="text-[13px] text-white/40">© {new Date().getFullYear()} Amigo. Small steps. Big future.</p>
           <div className="flex items-center gap-2">
             {SOCIALS.map((s) => (
               <a

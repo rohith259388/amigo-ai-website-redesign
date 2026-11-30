@@ -89,7 +89,8 @@ for (const route of routes) {
   mkdirSync(dirname(target), { recursive: true });
   const page = stripped
     .replace("</head>", () => `${head}\n    ${NO_JS}\n  </head>`)
-    .replace(ROOT, () => `<div id="root">${body}</div>`);
+    // data-path tells main.tsx which page this markup is, so it only hydrates a match.
+    .replace(ROOT, () => `<div id="root" data-path="${attr(seo.path)}">${body}</div>`);
   writeFileSync(target, page);
 }
 

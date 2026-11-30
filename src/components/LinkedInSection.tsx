@@ -1,4 +1,4 @@
-import { AnimatePresence, animate, motion, useInView, useMotionValue, useReducedMotion, useTransform } from "framer-motion";
+import { AnimatePresence, animate, motion, useInView, useMotionValue, useTransform } from "framer-motion";
 import {
   ArrowRight,
   Bell,
@@ -19,6 +19,7 @@ import {
   Users,
 } from "lucide-react";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useReducedMotion } from "@/hooks/useMediaQuery";
 import { useSequence } from "@/hooks/useSequence";
 import { EASE, SPRING } from "@/lib/motion";
 import { cn } from "@/utils/cn";
@@ -564,7 +565,7 @@ export function LinkedInSection() {
               </MagneticButton>
               <a
                 href="/linkedin/"
-                className="text-[14px] font-semibold text-amigo-purple underline-offset-4 transition-colors hover:underline"
+                className="py-1 text-[14px] font-semibold text-amigo-purple underline-offset-4 transition-colors hover:underline"
               >
                 See how it works
               </a>

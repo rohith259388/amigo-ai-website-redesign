@@ -64,7 +64,7 @@ export function Navbar({ activeHref }: { activeHref: string | null }) {
             )}
           >
             <a href="/" aria-label="Amigo — home" className="relative z-10 flex-shrink-0">
-              <Logo forceLight={open} />
+              <Logo forceLight={open} eager />
             </a>
 
             <ul className="hidden items-center gap-0.5 min-[1400px]:flex">

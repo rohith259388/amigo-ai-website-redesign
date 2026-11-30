@@ -3,7 +3,6 @@ import {
   motion,
   useMotionTemplate,
   useMotionValue,
-  useReducedMotion,
   useScroll,
   useSpring,
   useTransform,
@@ -11,7 +10,7 @@ import {
 } from "framer-motion";
 import { ArrowRight, BookOpen, Briefcase, Send, Video } from "lucide-react";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { useIsDesktop } from "@/hooks/useMediaQuery";
+import { useIsDesktop, useReducedMotion } from "@/hooks/useMediaQuery";
 import { EASE, SPRING } from "@/lib/motion";
 import { cn } from "@/utils/cn";
 import amigoMonogram from "@/assets/amigo-monogram.webp";

@@ -45,7 +45,7 @@ export function QuestionsSection() {
                     className="group flex h-full flex-col rounded-3xl border border-amigo-border bg-white p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-amigo-light/60 hover:shadow-glow"
                   >
                     <div className="flex items-center justify-between">
-                      <span className="rounded-full bg-amigo-pale px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.12em] text-amigo-purple">
+                      <span className="rounded-full bg-amigo-pale px-2.5 py-1 text-xs font-bold uppercase tracking-[0.12em] text-amigo-purple">
                         {q.category}
                       </span>
                       <ArrowUpRight size={18} className="text-amigo-dark/30 transition-colors group-hover:text-amigo-purple" />

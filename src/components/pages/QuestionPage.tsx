@@ -79,7 +79,7 @@ export function QuestionPage({ slug }: { slug: string }) {
               <Heart size={14} /> {question.likes}
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <Eye size={14} /> {question.solved.toLocaleString()} people practised
+              <Eye size={14} /> {question.solved.toLocaleString("en-US")} people practised
             </span>
             <span>Updated {question.date}</span>
             <span className="text-amigo-dark/35">

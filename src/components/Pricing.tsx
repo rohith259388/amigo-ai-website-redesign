@@ -31,11 +31,15 @@ const MONTHLY_PLAN = {
 };
 
 export function Pricing() {
-  const [view, setView] = useState<"minutes" | "monthly">(() => readRequestedPricingView() ?? "minutes");
+  const [view, setView] = useState<"minutes" | "monthly">("minutes");
 
   // A CTA elsewhere on the page (the Journey section's "50% off" pill) can flip this tab to
   // Monthly before scrolling here, even though Pricing is already mounted.
-  useEffect(() => onPricingViewRequest(setView), []);
+  useEffect(() => {
+    const requested = readRequestedPricingView();
+    if (requested) setView(requested);
+    return onPricingViewRequest(setView);
+  }, []);
 
   return (
     <section id="pricing" className="relative overflow-hidden bg-amigo-surface py-28 lg:py-40">
@@ -69,7 +73,7 @@ export function Pricing() {
                     <span className="relative inline-flex items-center">
                       {t.label}
                       {t.key === "monthly" && (
-                        <span className={cn("ml-1.5 rounded-full px-1.5 py-0.5 text-[10px]", on ? "bg-white/15 text-white" : "bg-amigo-pale text-amigo-purple")}>
+                        <span className={cn("ml-1.5 rounded-full px-1.5 py-0.5 text-xs", on ? "bg-white/15 text-white" : "bg-amigo-pale text-amigo-purple")}>
                           50% off
                         </span>
                       )}
@@ -136,7 +140,7 @@ function PlanCard({ plan: p, delay }: { plan: PlanCardData; delay: number }) {
         <>
           <div aria-hidden className="pointer-events-none absolute -inset-px rounded-[28px] bg-[linear-gradient(135deg,rgba(183,142,255,0.5),transparent_40%,transparent_60%,rgba(108,43,217,0.5))] [mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] [mask-composite:exclude] p-px" />
           <div aria-hidden className="pointer-events-none absolute right-6 top-6 h-32 w-32 rounded-full bg-amigo-purple/40 blur-3xl" />
-          <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-amigo-purple px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-white shadow-glow">
+          <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-amigo-purple px-3 py-1 text-xs font-bold uppercase tracking-[0.14em] text-white shadow-glow">
             Most Popular
           </span>
         </>
@@ -148,7 +152,7 @@ function PlanCard({ plan: p, delay }: { plan: PlanCardData; delay: number }) {
             <p.Icon size={20} />
           </span>
           {p.save && (
-            <span className={cn("rounded-full px-2.5 py-1 text-[11px] font-bold", p.featured ? "bg-white/15 text-white" : "bg-amigo-pale text-amigo-purple")}>
+            <span className={cn("rounded-full px-2.5 py-1 text-xs font-bold", p.featured ? "bg-white/15 text-white" : "bg-amigo-pale text-amigo-purple")}>
               {p.save}
             </span>
           )}
@@ -208,8 +212,8 @@ function MonthlyCard() {
           <p.Icon size={22} />
         </span>
         <div className="flex flex-col items-end gap-1.5">
-          <span className="rounded-full bg-white/15 px-2.5 py-1 text-[11px] font-bold text-white">{p.save}</span>
-          <span className="flex items-center gap-1 rounded-full bg-amigo-vivid/20 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.1em] text-amigo-light">
+          <span className="rounded-full bg-white/15 px-2.5 py-1 text-xs font-bold text-white">{p.save}</span>
+          <span className="flex items-center gap-1 rounded-full bg-amigo-vivid/20 px-2.5 py-1 text-xs font-bold uppercase tracking-[0.1em] text-amigo-light">
             <Clock size={11} /> Limited time
           </span>
         </div>

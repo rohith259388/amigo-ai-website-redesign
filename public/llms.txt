@@ -24,7 +24,7 @@
 - [Coding Interviews](https://www.amigohelp.ai/docs/coding-interviews/): Get real-time AI assistance during live coding interviews on HackerRank, LeetCode, CoderPad, Codility, and more. Solutions, explanations, and edge-case hints.
 - [Installation](https://www.amigohelp.ai/docs/installation/): Step-by-step installation of the Amigo desktop copilot on Windows 10/11 and macOS 12+. System requirements, download links, and first-run setup.
 - [Google Meet](https://www.amigohelp.ai/docs/platforms/meet/): Connect Amigo to Google Meet interviews. Setup, audio capture, and tips for a real-time AI copilot that stays out of Meet's screen share.
-- [Other Platforms](https://www.amigohelp.ai/docs/platforms/other/): Use Amigo with Webex, Skype, BlueJeans, HireVue, and other interview platforms. Real-time AI copilot, fully invisible to platforms and proctors.
+- [Other Platforms](https://www.amigohelp.ai/docs/platforms/other/): Use Amigo with Webex, BlueJeans, HireVue, and other interview platforms. Real-time AI copilot, fully invisible to platforms and proctors.
 - [Microsoft Teams](https://www.amigohelp.ai/docs/platforms/teams/): Connect Amigo to Microsoft Teams interviews. Setup, audio routing, and tips for an undetectable real-time AI copilot during live calls.
 - [Zoom](https://www.amigohelp.ai/docs/platforms/zoom/): Connect Amigo to Zoom interviews. Setup, audio routing, and tips to keep the AI copilot fully invisible during live calls.
 - [Practice Mode](https://www.amigohelp.ai/docs/practice-mode/): Use Amigo's Practice Mode to warm up before any interview. Get AI-generated questions, real-time answers, and build confidence before the real thing.

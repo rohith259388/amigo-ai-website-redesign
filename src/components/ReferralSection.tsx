@@ -1,6 +1,7 @@
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import { ArrowRight, BadgePercent, Check, CheckCircle2, Copy, Gift, Link2, Sparkles, Zap } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
+import { useReducedMotion } from "@/hooks/useMediaQuery";
 import { copyText } from "@/utils/copyText";
 import { cn } from "@/utils/cn";
 import { MagneticButton } from "./ui/MagneticButton";
@@ -25,7 +26,7 @@ function LinkPanel() {
   return (
     <div className="relative mx-auto w-full max-w-[440px]">
       <div className="rounded-3xl bg-white/10 p-4 ring-1 ring-white/20 backdrop-blur-md min-[420px]:p-5 sm:p-6">
-        <div className="text-[11px] font-bold uppercase tracking-[0.16em] text-white/55">Your permanent link</div>
+        <div className="text-xs font-bold uppercase tracking-[0.16em] text-white/55">Your permanent link</div>
         <div className="mt-3 flex items-center gap-2 rounded-2xl bg-white/10 p-2 ring-1 ring-white/10 min-[420px]:gap-3 min-[420px]:p-2.5">
           <span className="grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-white/15 text-white min-[420px]:h-10 min-[420px]:w-10">
             <Link2 size={18} />
@@ -91,7 +92,7 @@ export function ReferralSection() {
 
             <div className="pointer-events-none relative z-10 grid grid-cols-1 items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
               <div className="min-w-0">
-                <span className="inline-flex items-center gap-2 rounded-full bg-white/15 px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-white ring-1 ring-white/20">
+                <span className="inline-flex items-center gap-2 rounded-full bg-white/15 px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-white ring-1 ring-white/20">
                   <Gift size={13} /> Referral program
                 </span>
                 <TextReveal

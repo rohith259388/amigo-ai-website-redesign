@@ -11,7 +11,7 @@
 export const SITE_NAME = "Amigo";
 export const SITE_URL = "https://www.amigohelp.ai";
 export const OG_IMAGE = `${SITE_URL}/og-image.png`;
-export const TWITTER_HANDLE = "@amigohelp";
+export const TWITTER_HANDLE = "@AmigohelpAi";
 
 /**
  * Whether the app is served from real paths (/questions/tell-me-about-yourself)

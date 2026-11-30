@@ -1,7 +1,7 @@
 /**
  * Build-time server rendering, used only by scripts/prerender.mjs so each page's
  * HTML contains its headings, copy and links before any JavaScript runs. The
- * browser still renders with createRoot, which replaces this markup.
+ * browser hydrates this markup, so a first render must not depend on the browser.
  */
 import { StrictMode } from "react";
 import { renderToString } from "react-dom/server";

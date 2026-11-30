@@ -1,7 +1,8 @@
-import { motion, useInView, useReducedMotion } from "framer-motion";
+import { motion, useInView } from "framer-motion";
 import { DollarSign, Eye, Heart } from "lucide-react";
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import amigoMonogram from "@/assets/amigo-monogram.webp";
+import { useReducedMotion } from "@/hooks/useMediaQuery";
 import { SPRING } from "@/lib/motion";
 import { AmigoFloating } from "../ui/AmigoBot";
 import { Wave } from "../ui/Brand";

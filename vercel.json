@@ -33,6 +33,105 @@
       ],
       "destination": "https://www.amigohelp.ai/login/",
       "statusCode": 307
+    },
+    {
+      "source": "/account/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.amigohelp.ai/account/",
+      "statusCode": 307
+    },
+    {
+      "source": "/copilot-profiles/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.amigohelp.ai/copilot-profiles/",
+      "statusCode": 307
+    },
+    {
+      "source": "/dashboard/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.amigohelp.ai/dashboard/",
+      "statusCode": 307
+    },
+    {
+      "source": "/my-briefs/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.amigohelp.ai/my-briefs/",
+      "statusCode": 307
+    },
+    {
+      "source": "/my-docs/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.amigohelp.ai/my-docs/",
+      "statusCode": 307
+    },
+    {
+      "source": "/my-purchases/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.amigohelp.ai/my-purchases/",
+      "statusCode": 307
+    },
+    {
+      "source": "/resume-builder/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.amigohelp.ai/resume-builder/",
+      "statusCode": 307
+    },
+    {
+      "source": "/token-usage/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.amigohelp.ai/token-usage/",
+      "statusCode": 307
+    },
+    {
+      "source": "/tokens/purchase/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.amigohelp.ai/tokens/purchase/",
+      "statusCode": 307
     }
   ],
   "headers": [

@@ -1,6 +1,7 @@
-import { AnimatePresence, animate, motion, useInView, useMotionValue, useReducedMotion, useTransform } from "framer-motion";
+import { AnimatePresence, animate, motion, useInView, useMotionValue, useTransform } from "framer-motion";
 import { ArrowRight, Check, Download, Sparkles } from "lucide-react";
 import { useEffect, useRef, type ReactNode } from "react";
+import { useReducedMotion } from "@/hooks/useMediaQuery";
 import { useSequence } from "@/hooks/useSequence";
 import { EASE } from "@/lib/motion";
 import { cn } from "@/utils/cn";

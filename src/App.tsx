@@ -1,5 +1,5 @@
 import { MotionConfig } from "framer-motion";
-import { useLayoutEffect } from "react";
+import { useLayoutEffect, useRef } from "react";
 import { AutoApplySection } from "./components/AutoApplySection";
 import { BuddySection } from "./components/BuddySection";
 import { Ecosystem } from "./components/Ecosystem";
@@ -45,11 +45,16 @@ export default function App({ path }: { path?: string }) {
             : null;
 
   // The browser can't scroll to a section anchor that belongs to a page that isn't rendered yet.
+  const shownKey = useRef(routeKey);
   useLayoutEffect(() => {
+    // The first page is readable before this runs, so leave a visitor who has scrolled where they are.
+    const first = shownKey.current === routeKey;
+    shownKey.current = routeKey;
+    if (first && window.scrollY > 0) return;
     const anchored = routeKey === "home" || routeKey.startsWith("content");
     const section = anchored ? document.getElementById(window.location.hash.slice(1)) : null;
     if (section) section.scrollIntoView({ behavior: "instant" });
-    else window.scrollTo({ top: 0, behavior: "instant" });
+    else if (!first) window.scrollTo({ top: 0, behavior: "instant" });
   }, [routeKey]);
 
   return (

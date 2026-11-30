@@ -1,5 +1,6 @@
-import { AnimatePresence, motion, useInView, useReducedMotion } from "framer-motion";
+import { AnimatePresence, motion, useInView } from "framer-motion";
 import { useEffect, useLayoutEffect, useRef, useState, type ComponentType } from "react";
+import { useReducedMotion } from "@/hooks/useMediaQuery";
 import { EASE } from "@/lib/motion";
 import { cn } from "@/utils/cn";
 import amigoMonogram from "@/assets/amigo-monogram.webp";

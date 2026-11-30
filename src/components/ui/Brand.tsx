@@ -30,11 +30,14 @@ export function Logo({
   className,
   compact,
   forceLight,
+  eager,
 }: {
   className?: string;
   compact?: boolean;
   /** Always show the light (white) wordmark, ignoring the site theme — for use on permanently dark surfaces like the mobile menu overlay. */
   forceLight?: boolean;
+  /** For the header, which is visible as soon as the page is. */
+  eager?: boolean;
 }) {
   return (
     <>
@@ -43,7 +46,7 @@ export function Logo({
         alt="Amigo Logo"
         width={400}
         height={129}
-        loading="lazy"
+        loading={eager ? "eager" : "lazy"}
         className={cn("w-auto object-contain", forceLight ? "hidden" : "dark:hidden", compact ? "h-8" : "h-10", className)}
       />
       <img

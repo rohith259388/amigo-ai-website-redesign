@@ -1,5 +1,6 @@
-import { motion, useReducedMotion, type MotionValue } from "framer-motion";
+import { motion, type MotionValue } from "framer-motion";
 import { useId, type CSSProperties } from "react";
+import { useReducedMotion } from "@/hooks/useMediaQuery";
 import { cn } from "@/utils/cn";
 
 export type BotMood = "happy" | "wink" | "talk" | "focus";

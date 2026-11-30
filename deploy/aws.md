@@ -69,3 +69,16 @@ Do not copy the `noindex` header: it is for the `vercel.app` preview only.
    newly published pages, then `npm run build`.
 2. Unknown URLs should return status 404 with the new `404.html`.
 3. After launch, request every URL in the old sitemap and confirm 200 or 301.
+4. Open `/signup/`, `/login/` and `/dashboard/` on www.amigohelp.ai and confirm the app loads.
+5. Confirm the preview's `noindex` did not reach production. This must print nothing:
+
+```bash
+curl -sI https://www.amigohelp.ai/ | grep -i x-robots-tag
+```
+
+## If the domain ever moves to Vercel instead
+
+The `vercel.json` redirects that send app paths to www.amigohelp.ai apply to `vercel.app`
+addresses only, so they will not loop, but `/signup/`, `/login/` and the other app paths
+would return 404 on the new domain. Give the app its own address first (for example
+`app.amigohelp.ai`) and redirect there, or rewrite these paths to the app's origin.

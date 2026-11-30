@@ -1,5 +1,6 @@
-import { motion, useMotionValue, useReducedMotion, useSpring } from "framer-motion";
+import { motion, useMotionValue, useSpring } from "framer-motion";
 import { useRef, type MouseEvent, type ReactNode } from "react";
+import { useReducedMotion } from "@/hooks/useMediaQuery";
 import { cn } from "@/utils/cn";
 
 type Variant = "primary" | "gradient" | "ghost" | "light" | "outline-light";

@@ -19,9 +19,9 @@ function apply(theme: Theme) {
 
 /** The initial class is set by the inline script in index.html; this keeps it in sync afterwards. */
 export function useTheme() {
-  const [theme, setTheme] = useState<Theme>(() =>
-    typeof document !== "undefined" && document.documentElement.classList.contains("dark") ? "dark" : "light"
-  );
+  // "light" until mounted, to match the prerendered HTML; the page itself is already themed by CSS.
+  const [theme, setTheme] = useState<Theme>("light");
+  useEffect(() => setTheme(document.documentElement.classList.contains("dark") ? "dark" : "light"), []);
 
   // Follow the OS setting until the visitor picks a theme themselves.
   useEffect(() => {

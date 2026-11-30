@@ -142,6 +142,28 @@ def has_block(node):
     return any(isinstance(k, Node) and k.tag not in DROP and (k.tag in BLOCK or has_block(k)) for k in node.kids)
 
 
+# Fixes to copied pages, applied on every import so a re-run keeps them. Drop one once the live site is fixed.
+SKYPE_ROW = "<tr><td>Skype</td><td>✓</td><td>✓</td><td>Consumer and Skype for Business both supported</td></tr>"
+CORRECTIONS = {  # Microsoft retired Skype in May 2025
+    "/docs": [("<li>Skype</li>", "")],
+    "/docs/platforms/other": [("Webex, Skype, BlueJeans", "Webex, BlueJeans"), ("Webex, Skype, and", "Webex, and"),
+                              (SKYPE_ROW, "")],
+    # This page does not exist; the Copilot Profiles screen is in the app.
+    "/blog/ai-resume-builder-guide": [('"/docs/copilot-profiles/', '"/copilot-profiles/')],
+}
+
+
+def correct(page, problems):
+    text = json.dumps(page, ensure_ascii=False)
+    for old, new in CORRECTIONS.get(page["path"], []):
+        # Compare the way the text appears inside JSON, where double quotes are escaped.
+        old, new = (json.dumps(v, ensure_ascii=False)[1:-1] for v in (old, new))
+        if old not in text:
+            problems.append((page["path"], "correction no longer matches", old[:60]))
+        text = text.replace(old, new)
+    return json.loads(text)
+
+
 SYMBOLS = {"check_circle": "✓", "remove_circle": "—"}
 
 
@@ -464,6 +486,8 @@ for file in sorted(glob.glob(os.path.join(SRC, "*.html"))):
         page["html"], page["faqs"] = body, missing
     if related:
         page["related"] = list(dict.fromkeys(related))
+    page = correct(page, problems)
+    body = page["html"]
     pages.append(page)
     words = len(re.sub(r"<[^>]+>", " ", body).split())
     words += sum(len(f["a"].split()) for f in page.get("faqs", []))

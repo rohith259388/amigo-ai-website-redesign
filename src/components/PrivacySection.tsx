@@ -143,7 +143,7 @@ export function PrivacySection() {
                         <img src={p.logo} alt={`${p.name} logo`} width={40} height={40} loading="lazy" decoding="async" className="h-full w-full object-contain" />
                       </span>
                       <span className="text-[13px] font-bold leading-tight text-amigo-dark">{p.name}</span>
-                      <span className="flex items-center gap-1 text-[11px] font-semibold text-emerald-600">
+                      <span className="flex items-center gap-1 text-xs font-semibold text-emerald-600">
                         <span className={cn("h-1.5 w-1.5 rounded-full bg-emerald-500")} />
                         Verified
                       </span>

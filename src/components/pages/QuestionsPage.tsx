@@ -363,7 +363,7 @@ function QuestionCard({ question: q }: { question: Question }) {
           <Heart size={14} className="transition-colors group-hover:text-amigo-purple" /> {q.likes}
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <Eye size={14} /> {q.solved.toLocaleString()} people practised
+          <Eye size={14} /> {q.solved.toLocaleString("en-US")} people practised
         </span>
         <span className="ml-auto text-amigo-dark/40">{q.date}</span>
       </div>

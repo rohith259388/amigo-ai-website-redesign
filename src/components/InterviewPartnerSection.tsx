@@ -1,5 +1,6 @@
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import { Check, Code2, FileText, Mic, MessageSquare, Terminal, X, Zap, type LucideIcon } from "lucide-react";
+import { useReducedMotion } from "@/hooks/useMediaQuery";
 import { EASE, SPRING } from "@/lib/motion";
 import { cn } from "@/utils/cn";
 import { Eyebrow, LiveDot, Wave } from "./ui/Brand";

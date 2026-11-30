@@ -13,7 +13,7 @@ export function FAQ() {
           <Reveal delay={0.2}>
             <p className="mt-6 max-w-[380px] text-[17px] leading-relaxed text-amigo-dark/60">
               Can't find what you're looking for? Say hi at{" "}
-              <a href="mailto:support@amigohelp.ai" className="font-semibold text-amigo-purple underline-offset-4 hover:underline">
+              <a href="mailto:support@amigohelp.ai" className="inline-block py-0.5 font-semibold text-amigo-purple underline-offset-4 hover:underline">
                 support@amigohelp.ai
               </a>
               .

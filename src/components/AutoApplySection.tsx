@@ -1,6 +1,7 @@
-import { AnimatePresence, motion, useInView, useReducedMotion } from "framer-motion";
+import { AnimatePresence, motion, useInView } from "framer-motion";
 import { ArrowRight, Check, MapPin, Search } from "lucide-react";
 import { useMemo, useRef } from "react";
+import { useReducedMotion } from "@/hooks/useMediaQuery";
 import { useSequence } from "@/hooks/useSequence";
 import { EASE, SPRING } from "@/lib/motion";
 import { cn } from "@/utils/cn";
@@ -41,7 +42,7 @@ export function AutoApplySection() {
       <div className="container-x relative">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
-            <span className="inline-flex items-center gap-2 rounded-full bg-amigo-dark px-3 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-white">
+            <span className="inline-flex items-center gap-2 rounded-full bg-amigo-dark px-3 py-1 text-xs font-bold uppercase tracking-[0.16em] text-white">
               <LiveDot color="#B78EFF" /> Coming soon
             </span>
             <TextReveal
