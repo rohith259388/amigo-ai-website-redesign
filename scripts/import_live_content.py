@@ -153,8 +153,12 @@ CORRECTIONS = {  # Microsoft retired Skype in May 2025
 }
 
 
+# Ask Unsplash for a modern format at moderate quality: noticeably smaller files.
+STOCK_IMAGE = re.compile(r"(https://images\.unsplash\.com/photo-[\w-]+\?)(?!auto=)")
+
+
 def correct(page, problems):
-    text = json.dumps(page, ensure_ascii=False)
+    text = STOCK_IMAGE.sub(r"\1auto=format&q=60&", json.dumps(page, ensure_ascii=False))
     for old, new in CORRECTIONS.get(page["path"], []):
         # Compare the way the text appears inside JSON, where double quotes are escaped.
         old, new = (json.dumps(v, ensure_ascii=False)[1:-1] for v in (old, new))

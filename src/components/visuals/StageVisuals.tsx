@@ -292,7 +292,7 @@ export function ProfileVisual({ active = true, className }: VisualProps) {
           <Avatar name="Alex Morgan" size={44} />
           <div className="leading-tight">
             <div className="text-[14px] font-bold">Alex Morgan</div>
-            <div className="text-[11px] text-amigo-dark/50">alex@amigo.app</div>
+            <div className="text-[11px] text-amigo-dark/50">alex@example.com</div>
           </div>
           <Ring value={active ? 100 : 0} size={40} className="ml-auto text-amigo-purple" />
         </div>

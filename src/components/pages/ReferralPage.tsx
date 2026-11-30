@@ -35,7 +35,7 @@ import { copyText } from "@/utils/copyText";
 import { Reveal } from "../ui/Reveal";
 
 const CONTACT_EMAIL = "support@amigohelp.ai";
-const DEMO_LINK = "amigo.ai/r/jane-doe";
+const DEMO_LINK = "amigohelp.ai/r/jane-doe";
 
 // In-page jumps use scrollIntoView: a plain "#apply" href would change the hash and send the router home.
 function scrollToId(id: string) {
@@ -556,7 +556,7 @@ function PrivacyBand() {
 function HowItWorks() {
   const [copied, setCopied] = useState(false);
   const copy = async () => {
-    if (!(await copyText(`https://${DEMO_LINK}`))) return;
+    if (!(await copyText(`https://www.${DEMO_LINK}`))) return;
     setCopied(true);
     setTimeout(() => setCopied(false), 1800);
   };
@@ -611,7 +611,7 @@ function HowItWorks() {
                 <div>
                   <small className="block text-[12px] font-bold uppercase tracking-[0.06em] text-amigo-dark/40">Your permanent link</small>
                   <strong className="text-[18px] text-amigo-dark">
-                    amigo.ai/r/<span className="text-gradient">jane-doe</span>
+                    amigohelp.ai/r/<span className="text-gradient">jane-doe</span>
                   </strong>
                 </div>
               </div>

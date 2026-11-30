@@ -418,7 +418,7 @@ function Browser({ step, clicked, reduce }: { step: number; clicked: boolean; re
         <i className="h-2.5 w-2.5 rounded-full bg-[#34D399]/80" />
         <div className="ml-2 flex min-w-0 flex-1 items-center gap-1.5 rounded-[8px] bg-white px-3 py-1 text-[11.5px] text-black/55">
           <Lock size={11} className="shrink-0" />
-          <span className="truncate">{onLinkedIn ? "linkedin.com/in/your-name" : "amigo.ai/linkedin-score"}</span>
+          <span className="truncate">{onLinkedIn ? "linkedin.com/in/your-name" : "amigohelp.ai/linkedin"}</span>
         </div>
       </div>
 

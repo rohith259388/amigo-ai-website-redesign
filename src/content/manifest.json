@@ -16,7 +16,7 @@
   "readTime": "1 min read",
   "date": "13 July 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=1200&h=800&fit=crop&crop=faces",
+   "src": "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?auto=format&q=60&w=1200&h=800&fit=crop&crop=faces",
    "alt": "A computer display with line charts and analytics panels."
   }
  },
@@ -30,7 +30,7 @@
   "readTime": "2 min read",
   "date": "6 July 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=1200&h=800&fit=crop&crop=center",
+   "src": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?auto=format&q=60&w=1200&h=800&fit=crop&crop=center",
    "alt": "A laptop on a bright desk beside large office windows."
   }
  },
@@ -58,7 +58,7 @@
   "readTime": "3 min read",
   "date": "3 July 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=1200&h=800&fit=crop&crop=faces",
+   "src": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&q=60&w=1200&h=800&fit=crop&crop=faces",
    "alt": "A smiling professional standing in a bright office."
   }
  },
@@ -72,7 +72,7 @@
   "readTime": "3 min read",
   "date": "1 July 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=1200&h=800&fit=crop&crop=center",
+   "src": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&q=60&w=1200&h=800&fit=crop&crop=center",
    "alt": "A brain-shaped circuit pattern against a blue electronic background."
   }
  },
@@ -86,7 +86,7 @@
   "readTime": "3 min read",
   "date": "2 July 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1200&h=800&fit=crop&crop=center",
+   "src": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&q=60&w=1200&h=800&fit=crop&crop=center",
    "alt": "An opened laptop showing its internal electronic components."
   }
  },
@@ -100,7 +100,7 @@
   "readTime": "5 min read",
   "date": "6 August 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=1200&h=800&fit=crop&crop=center",
+   "src": "https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&q=60&w=1200&h=800&fit=crop&crop=center",
    "alt": "A blank clipboard and pen beside a laptop on a desk."
   }
  },
@@ -114,7 +114,7 @@
   "readTime": "3 min read",
   "date": "18 June 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1200&h=800&fit=crop&crop=center",
+   "src": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&q=60&w=1200&h=800&fit=crop&crop=center",
    "alt": "Rows of green computer characters on a dark screen."
   }
  },
@@ -128,7 +128,7 @@
   "readTime": "7 min read",
   "date": "21 July 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1577415124269-fc1140a69e91?w=1200&h=800&fit=crop&crop=center",
+   "src": "https://images.unsplash.com/photo-1577415124269-fc1140a69e91?auto=format&q=60&w=1200&h=800&fit=crop&crop=center",
    "alt": "Two business professionals reviewing a tablet in an office."
   }
  },
@@ -142,7 +142,7 @@
   "readTime": "11 min read",
   "date": "14 August 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=800&fit=crop&crop=center",
+   "src": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&q=60&w=1200&h=800&fit=crop&crop=center",
    "alt": "Close-up of the circuits and components on a computer board."
   }
  },
@@ -156,7 +156,7 @@
   "readTime": "9 min read",
   "date": "16 June 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=1200&h=800&fit=crop&crop=faces",
+   "src": "https://images.unsplash.com/photo-1551836022-deb4988cc6c0?auto=format&q=60&w=1200&h=800&fit=crop&crop=faces",
    "alt": "A professional woman standing beside an office window and brick wall."
   }
  },
@@ -170,7 +170,7 @@
   "readTime": "2 min read",
   "date": "14 June 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&h=800&fit=crop&crop=faces",
+   "src": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&q=60&w=1200&h=800&fit=crop&crop=faces",
    "alt": "A group collaborating around laptops at a shared table."
   }
  },
@@ -184,7 +184,7 @@
   "readTime": "1 min read",
   "date": "11 July 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&h=800&fit=crop&crop=center",
+   "src": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&q=60&w=1200&h=800&fit=crop&crop=center",
    "alt": "A quiet modern office with desks and meeting spaces."
   }
  },
@@ -212,7 +212,7 @@
   "readTime": "2 min read",
   "date": "4 July 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1200&h=800&fit=crop&crop=faces",
+   "src": "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&q=60&w=1200&h=800&fit=crop&crop=faces",
    "alt": "Close-up of two professionals shaking hands."
   }
  },
@@ -268,7 +268,7 @@
   "readTime": "8 min read",
   "date": "28 July 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200&h=800&fit=crop&crop=center",
+   "src": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&q=60&w=1200&h=800&fit=crop&crop=center",
    "alt": "People working in a spacious open-plan office."
   }
  },
@@ -282,7 +282,7 @@
   "readTime": "6 min read",
   "date": "13 August 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&h=800&fit=crop&crop=center",
+   "src": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&q=60&w=1200&h=800&fit=crop&crop=center",
    "alt": "Looking upward between modern glass office buildings."
   }
  },
@@ -366,7 +366,7 @@
   "readTime": "10 min read",
   "date": "20 August 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1200&h=800&fit=crop&crop=faces",
+   "src": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&q=60&w=1200&h=800&fit=crop&crop=faces",
    "alt": "Two colleagues celebrating with a high five at an office table."
   }
  },
@@ -380,7 +380,7 @@
   "readTime": "2 min read",
   "date": "17 June 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=1200&h=800&fit=crop&crop=center",
+   "src": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&q=60&w=1200&h=800&fit=crop&crop=center",
    "alt": "Colleagues discussing work beside an open laptop."
   }
  },
@@ -408,7 +408,7 @@
   "readTime": "7 min read",
   "date": "12 August 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1200&h=800&fit=crop&crop=center",
+   "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&q=60&w=1200&h=800&fit=crop&crop=center",
    "alt": "A bright office corridor with glass-walled meeting rooms."
   }
  },
@@ -576,7 +576,7 @@
   "readTime": "2 min read",
   "date": "7 July 2026",
   "hero": {
-   "src": "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=1200&h=800&fit=crop&crop=faces",
+   "src": "https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&q=60&w=1200&h=800&fit=crop&crop=faces",
    "alt": "Three young colleagues discussing work around a table."
   }
  },

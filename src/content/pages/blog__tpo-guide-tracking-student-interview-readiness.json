@@ -4,7 +4,7 @@
  "title": "The TPO's Guide to Tracking Student Interview Readiness | Amigo — AI Career Companion & Interview Copilot",
  "description": "A framework for placement cells to spot which students are genuinely interview ready: practice volume, skill gap signals, and a simple readiness score.",
  "ogType": "article",
- "image": "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=1200&h=800&fit=crop&crop=faces",
+ "image": "https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&q=60&w=1200&h=800&fit=crop&crop=faces",
  "jsonLd": [
   {
    "@context": "https://schema.org",
@@ -20,7 +20,7 @@
    "url": "https://www.amigohelp.ai/blog/tpo-guide-tracking-student-interview-readiness/",
    "image": {
     "@type": "ImageObject",
-    "url": "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=1200&h=800&fit=crop&crop=faces",
+    "url": "https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&q=60&w=1200&h=800&fit=crop&crop=faces",
     "width": 1200,
     "height": 800
    },
@@ -107,7 +107,7 @@
  "date": "7 July 2026",
  "author": "David Park",
  "hero": {
-  "src": "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=1200&h=800&fit=crop&crop=faces",
+  "src": "https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&q=60&w=1200&h=800&fit=crop&crop=faces",
   "alt": "Three young colleagues discussing work around a table."
  },
  "html": "<p>Every placement cell runs into the same problem in the final weeks before interviews start: a few hundred students, uneven readiness, and no easy way to tell who actually needs attention versus who's already solid. The instinct is to run more workshops. The better fix is visibility: a small set of concrete signals that tell you, per student, whether \"they've had training\" has actually turned into \"they're ready.\"</p>\n <h2>Why Training Attendance Isn't a Readiness Signal</h2>\n <p>Attending a mock interview workshop tells you a student showed up. It doesn't tell you they've internalized anything. Readiness comes from repetition under mild pressure, not exposure to a framework once. This is the same gap that shows up across the wider shift in campus recruiting toward <a href=\"/blog/ai-campus-placements-2026-guide/\">skill-gap analysis and role-based assessment</a>: recruiters are looking past a single data point (a score, a workshop certificate) toward evidence of actual demonstrated ability. Placement cells benefit from applying the same standard internally.</p>\n <h2>Four Signals Worth Tracking</h2>\n <p>1</p>\n<p>Mock interview volume completed, not just scheduled</p>\n<p>A student who has run five full mock interviews is in a meaningfully different position than one who attended a single workshop demo. Track completions, not sign-ups.</p>\n<p>2</p>\n<p>Coverage across round types</p>\n<p>A student who has only practiced the technical round is frequently blindsided by the more open-ended HR or group discussion round. Track whether each round type has been rehearsed at least once, not just total practice count.</p>\n<p>3</p>\n<p>Skill-gap assessment results against target roles</p>\n<p>Compare each student's demonstrated skills against the actual requirements of the roles they're targeting. Gaps identified early leave time to close them before interviews; gaps found on placement day don't.</p>\n<p>4</p>\n<p>Self-reported confidence plus a mentor or senior sign-off</p>\n<p>Quantitative signals miss things a five-minute conversation catches immediately. Pair the numbers with a quick qualitative check from someone who has actually watched the student practice.</p>\n <h2>Building a Simple Readiness Score</h2>\n <p>You don't need sophisticated tooling to make this actionable: a lightweight three-tier flag is usually enough to triage attention in the final weeks:</p>\n <ul><li><strong>Ready</strong>: strong practice volume, all round types covered, no unresolved skill gaps against target roles</li><li><strong>Needs practice</strong>: decent volume but gaps in round-type coverage, or an unresolved skill gap with time left to close it</li><li><strong>At risk</strong>: low or no completed mock interviews, or a skill gap that's unlikely to close before placement day without direct intervention</li></ul>\n <p>This kind of flag turns \"review every student individually\" into \"spend one-on-one coaching time on the at-risk list first\", a much faster triage decision when time before placement day is the scarcest resource in the room.</p>\n <h2>Where Tools Like Amigo Fit In</h2>\n <p>To be direct about scope: Amigo doesn't currently offer a cohort-level dashboard for placement cells. It's a per-student tool for unlimited, self-paced AI mock interview practice with instant feedback on structure and delivery. What it does solve is the practice-volume signal above: a placement cell can recommend it as one input students use between scheduled workshops, and gauge engagement through direct conversation rather than an institute-wide report. The readiness framework in this guide holds regardless of which specific tools your cell uses to get students there.</p>\n <p>Give every student unlimited practice reps</p>\n<p>Amigo lets any student run unlimited AI mock interviews with instant feedback, no scheduling, no per-session cost.</p>\n<p><a href=\"/signup/\">Try Amigo free →</a></p>",

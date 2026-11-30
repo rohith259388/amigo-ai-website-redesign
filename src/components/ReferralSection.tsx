@@ -8,7 +8,7 @@ import { MagneticButton } from "./ui/MagneticButton";
 import { Reveal, TextReveal } from "./ui/Reveal";
 
 const PERKS = ["Free to join", "No follower minimum", "Weekly payouts"];
-const SAMPLE_LINK = "https://amigo.ai/r/jane-doe";
+const SAMPLE_LINK = "https://www.amigohelp.ai/r/jane-doe";
 
 function LinkPanel() {
   const reduce = useReducedMotion();
@@ -28,11 +28,12 @@ function LinkPanel() {
       <div className="rounded-3xl bg-white/10 p-4 ring-1 ring-white/20 backdrop-blur-md min-[420px]:p-5 sm:p-6">
         <div className="text-xs font-bold uppercase tracking-[0.16em] text-white/55">Your permanent link</div>
         <div className="mt-3 flex items-center gap-2 rounded-2xl bg-white/10 p-2 ring-1 ring-white/10 min-[420px]:gap-3 min-[420px]:p-2.5">
-          <span className="grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-white/15 text-white min-[420px]:h-10 min-[420px]:w-10">
+          {/* Decorative: hidden on the narrowest phones so the whole link fits. */}
+          <span className="hidden h-8 w-8 shrink-0 place-items-center rounded-xl bg-white/15 text-white min-[360px]:grid min-[420px]:h-10 min-[420px]:w-10">
             <Link2 size={18} />
           </span>
-          <span className="min-w-0 flex-1 truncate text-[13px] font-semibold text-white min-[420px]:text-[15px]">
-            amigo.ai/r/<span className="text-amigo-lilac">jane-doe</span>
+          <span className="min-w-0 flex-1 truncate text-xs font-semibold text-white min-[375px]:text-[13px] min-[420px]:text-[15px]">
+            amigohelp.ai/r/<span className="text-amigo-lilac">jane-doe</span>
           </span>
           <button
             type="button"

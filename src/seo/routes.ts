@@ -12,6 +12,7 @@ import { HOME_FAQS, LINKEDIN_FAQS, REFERRAL_FAQS } from "@/data/faqs";
 import { MINUTE_PLANS, MONTHLY_PRICE } from "@/data/plans";
 import { QUESTIONS } from "@/data/questions";
 import type { Route } from "@/hooks/useRoute";
+import { DESCRIPTIONS, TITLES } from "./overrides";
 import { breadcrumbs, clamp, faqPage, type JsonLd, type SeoMeta, SITE_NAME, SITE_URL, urlFor } from "./seo";
 
 const QUESTIONS_CRUMB = { name: "Interview questions", path: "/questions" };
@@ -26,6 +27,27 @@ function inrPrices(): number[] {
     .map((plan) => Number(plan.price.replace(/[^\d.]/g, "")))
     .filter((price) => Number.isFinite(price))
     .sort((a, b) => a - b);
+}
+
+/** At most 60 characters: the brand is added only when there is room for it. */
+function searchTitle(path: string, title: string): string {
+  const base = TITLES[path] ?? title.replace(/\s*\|\s*Amigo\b.*$/, "");
+  const branded = base.includes("|") ? base : `${base} | ${SITE_NAME}`;
+  return branded.length <= 60 ? branded : base;
+}
+
+/** Fix imported structured data: name the last breadcrumb after the page and drop the retired HowTo type. */
+function contentJsonLd(blocks: JsonLd[], heading: string): JsonLd[] {
+  return blocks
+    .filter((block) => block["@type"] !== "HowTo")
+    .map((block) => {
+      if (block["@type"] !== "BreadcrumbList") return block;
+      const items = block.itemListElement as JsonLd[];
+      return {
+        ...block,
+        itemListElement: items.map((item, i) => (i === items.length - 1 && item.name === "Article" ? { ...item, name: heading } : item)),
+      };
+    });
 }
 
 function softwareApplication(): JsonLd {
@@ -88,14 +110,13 @@ function questionSeo(slug: string): SeoMeta {
   // The question is the term the page should rank for, so it keeps the room and the
   // brand suffix is dropped when the two together would be truncated in results.
   const headline = titleCase(question.question);
-  const withBrand = `${headline} | ${SITE_NAME}`;
 
   const approach = clamp(question.answer.approach);
   const tail = " Includes an example answer you can adapt.";
   const roomForTail = !approach.endsWith("…") && approach.length + tail.length <= 155;
 
   return {
-    title: withBrand.length <= 60 ? withBrand : headline,
+    title: searchTitle(`/questions/${question.slug}`, headline),
     description: roomForTail ? approach + tail : approach,
     path: `/questions/${question.slug}`,
     ogType: "article",
@@ -133,13 +154,13 @@ export function seoForRoute(route: Route): SeoMeta {
       const page = contentFor(route.path);
       if (!page) throw new Error(`Content for ${route.path} has not been loaded.`);
       return {
-        title: page.title,
-        description: page.description,
+        title: searchTitle(page.path, page.title),
+        description: DESCRIPTIONS[page.path] ?? page.description,
         verbatim: true,
         path: page.path,
         ogType: page.ogType,
         image: page.image ?? undefined,
-        jsonLd: page.jsonLd,
+        jsonLd: contentJsonLd(page.jsonLd, page.h1),
       };
     }
 
@@ -149,7 +170,7 @@ export function seoForRoute(route: Route): SeoMeta {
         description:
           "Upload your LinkedIn profile as a PDF and get a score with the exact fixes recruiters notice: your headline, your About and the skills they search for.",
         path: "/linkedin",
-        jsonLd: [faqPage(LINKEDIN_FAQS)],
+        jsonLd: [faqPage(LINKEDIN_FAQS), breadcrumbs([{ name: "LinkedIn profile score", path: "/linkedin" }])],
       };
 
     case "referral":

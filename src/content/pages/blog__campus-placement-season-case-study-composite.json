@@ -4,7 +4,7 @@
  "title": "Case Study: What a Strong Campus Placement Season with Amigo Looks Like | Amigo — AI Career Companion & Interview Copilot",
  "description": "A composite case study from patterns across partner institutes: how placement cells structure practice volume and readiness tracking through a busy season.",
  "ogType": "article",
- "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&h=800&fit=crop&crop=center",
+ "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&q=60&w=1200&h=800&fit=crop&crop=center",
  "jsonLd": [
   {
    "@context": "https://schema.org",
@@ -20,7 +20,7 @@
    "url": "https://www.amigohelp.ai/blog/campus-placement-season-case-study-composite/",
    "image": {
     "@type": "ImageObject",
-    "url": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&h=800&fit=crop&crop=center",
+    "url": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&q=60&w=1200&h=800&fit=crop&crop=center",
     "width": 1200,
     "height": 800
    },
@@ -99,7 +99,7 @@
  "date": "11 July 2026",
  "author": "Priya Sharma",
  "hero": {
-  "src": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&h=800&fit=crop&crop=center",
+  "src": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&q=60&w=1200&h=800&fit=crop&crop=center",
   "alt": "A quiet modern office with desks and meeting spaces."
  },
  "html": "<p>This is a composite case study, not a single institute's audited report. We've built it from patterns that show up repeatedly across partner placement cells, because those patterns are more useful to a TPO evaluating their own season than one institute's unverifiable headline number would be.</p>\n <h2>What the Strongest Cohorts Have in Common</h2>\n <p>Across the placement cells we work with, the ones that report the smoothest seasons tend to share the same habit: they track practice volume and round-type coverage <a href=\"/blog/tpo-guide-tracking-student-interview-readiness/\">per student</a>, starting weeks before interviews, rather than relying on attendance at group workshops as a proxy for readiness.</p>\n <p>1</p>\n<p>Practice starts early, not the week before</p>\n<p>Cells that begin flagging low-practice students a month out have more runway to intervene than those who only look at readiness in the final week.</p>\n<p>2</p>\n<p>Round-type coverage gets checked, not just volume</p>\n<p>A student with ten technical-round reps and zero HR-round reps still shows up as 'at risk' once round-type coverage is tracked separately.</p>\n<p>3</p>\n<p>Amigo is the practice layer, not the dashboard</p>\n<p>Placement cells use unlimited self-paced mock sessions to close the practice-volume gap; they still run their own tracking and mentor check-ins on top.</p>\n <p>See the readiness framework behind this</p>\n<p>Read the full breakdown of the signals worth tracking before placement day.</p>\n<p><a href=\"/blog/tpo-guide-tracking-student-interview-readiness/\">Read the TPO guide →</a></p>",
