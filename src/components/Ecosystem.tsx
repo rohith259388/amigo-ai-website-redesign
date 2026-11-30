@@ -3,7 +3,7 @@ import { Briefcase, FileText, Send, Sparkles, Users, type LucideIcon } from "luc
 import { useEffect, useRef, useState, type ComponentType } from "react";
 import { EASE } from "@/lib/motion";
 import { cn } from "@/utils/cn";
-import amigoMonogram from "@/assets/amigo-monogram.png";
+import amigoMonogram from "@/assets/amigo-monogram.webp";
 import { AmigoBot } from "./ui/AmigoBot";
 import { Eyebrow } from "./ui/Brand";
 import { Reveal, TextReveal } from "./ui/Reveal";

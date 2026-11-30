@@ -52,7 +52,18 @@ function handler(event) {
 }
 ```
 
-## 3. Before and after
+## 3. Response headers
+
+The cache and security headers in `vercel.json` need a CloudFront equivalent:
+
+- `/assets/*`: `Cache-Control: public, max-age=31536000, immutable` (file names change when
+  content changes; check the app's own `/assets/` files are also hashed).
+- All pages: `X-Content-Type-Options: nosniff`, `X-Frame-Options: SAMEORIGIN`,
+  `Referrer-Policy: strict-origin-when-cross-origin`. These also apply to the app, so test it.
+
+Do not copy the `noindex` header: it is for the `vercel.app` preview only.
+
+## 4. Before and after
 
 1. While the old site is still live, run `python3 -I scripts/import_live_content.py` to pick up
    newly published pages, then `npm run build`.

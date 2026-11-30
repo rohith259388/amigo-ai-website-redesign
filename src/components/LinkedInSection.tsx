@@ -26,7 +26,7 @@ import { Eyebrow } from "./ui/Brand";
 import { MagneticButton } from "./ui/MagneticButton";
 import { Reveal, TextReveal } from "./ui/Reveal";
 
-const AMIGO_ICON = "https://res.cloudinary.com/ddr8ylakx/image/upload/v1790406127/Amigo_Help_AI_Favicon_geib8p.svg";
+const AMIGO_ICON = "https://res.cloudinary.com/ddr8ylakx/image/upload/f_auto,q_auto,w_96/v1790406127/Amigo_Help_AI_Favicon_geib8p.svg";
 const LI_BLUE = "#0A66C2";
 const LI_FONT = '-apple-system, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
 
@@ -207,7 +207,7 @@ function AmigoScene({ step, clicked, reduce }: { step: number; clicked: boolean;
     <div className="absolute inset-0 bg-amigo-surface p-3 sm:p-4">
       <div className="flex items-center gap-2.5">
         <span className="grid h-8 w-8 place-items-center rounded-full bg-white shadow-sm">
-          <img src={AMIGO_ICON} alt="" draggable={false} className="h-4 w-auto select-none" />
+          <img src={AMIGO_ICON} alt="" width={96} height={77} loading="lazy" draggable={false} className="h-4 w-auto select-none" />
         </span>
         <span className="text-[14px] font-bold text-amigo-dark">LinkedIn Profile Score</span>
       </div>
@@ -463,7 +463,7 @@ function StepList({ step }: { step: number }) {
     <div className="flex flex-col">
       <div className="flex items-center gap-3">
         <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white ring-4 ring-amigo-light/30">
-          <img src={AMIGO_ICON} alt="" draggable={false} className="h-6 w-auto select-none" />
+          <img src={AMIGO_ICON} alt="" width={96} height={77} loading="lazy" draggable={false} className="h-6 w-auto select-none" />
         </span>
         <div>
           <div className="text-[14px] font-semibold text-white/90">How to get your LinkedIn PDF</div>
@@ -558,7 +558,7 @@ export function LinkedInSection() {
               headline, your About and the skills they search for.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
-              <MagneticButton href="/#pricing" size="md">
+              <MagneticButton href="/signup/" size="md">
                 Score My Profile
                 <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-0.5" />
               </MagneticButton>

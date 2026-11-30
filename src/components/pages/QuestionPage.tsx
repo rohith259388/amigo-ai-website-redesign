@@ -1,11 +1,9 @@
 import { ArrowLeft, ArrowRight, Eye, Heart } from "lucide-react";
-import amigoMonogram from "@/assets/amigo-monogram.png";
-import { averageRating, QUESTIONS } from "@/data/questions";
-import { Avatar } from "../ui/Brand";
+import amigoMonogram from "@/assets/amigo-monogram.webp";
+import { QUESTIONS } from "@/data/questions";
 import { Breadcrumbs } from "../ui/Breadcrumbs";
 import { CompanyMark } from "../ui/CompanyMark";
 import { Reveal, TextReveal } from "../ui/Reveal";
-import { Stars } from "../ui/Stars";
 
 const DIFFICULTY_COLOR: Record<string, string> = { Easy: "#16A34A", Medium: "#F59E0B", Hard: "#EF4444" };
 
@@ -44,7 +42,6 @@ export function QuestionPage({ slug }: { slug: string }) {
   }
 
   const next = QUESTIONS[(index + 1) % QUESTIONS.length];
-  const rating = averageRating(question);
 
   return (
     <section className="relative overflow-hidden bg-[linear-gradient(180deg,var(--color-amigo-surface)_0%,var(--c-card)_55%)] pb-28 pt-32 lg:pb-36 lg:pt-40">
@@ -102,7 +99,7 @@ export function QuestionPage({ slug }: { slug: string }) {
             <article className="overflow-hidden rounded-[28px] border border-white/80 bg-white shadow-[0_50px_120px_-40px_rgba(108,43,217,0.35)]">
               <header className="flex items-center gap-3 border-b border-amigo-border/70 px-6 py-4 sm:px-8">
                 <span className="grid h-11 w-11 place-items-center rounded-full bg-amigo-dark">
-                  <img src={amigoMonogram} alt="" className="h-7 w-7 object-contain" />
+                  <img src={amigoMonogram} alt="" width={480} height={638} loading="lazy" className="h-7 w-7 object-contain" />
                 </span>
                 <div className="leading-tight">
                   <div className="text-[15px] font-bold text-amigo-dark">Amigo's answer</div>
@@ -125,45 +122,6 @@ export function QuestionPage({ slug }: { slug: string }) {
               </div>
             </article>
           </Reveal>
-
-          <div className="mt-16">
-            <div className="flex flex-wrap items-end justify-between gap-4 border-b border-amigo-dark/10 pb-6">
-              <div>
-                <h2 className="text-[26px] font-extrabold tracking-[-0.03em] text-amigo-dark sm:text-[32px]">Reviews</h2>
-                <p className="mt-1 text-[14px] text-amigo-dark/55">From people who used this answer in real interviews.</p>
-              </div>
-              <div className="flex items-center gap-3">
-                <span className="text-[36px] font-extrabold leading-none tracking-[-0.03em] text-amigo-dark">{rating.toFixed(1)}</span>
-                <div>
-                  <Stars rating={rating} size={16} />
-                  <div className="mt-1 text-[12px] text-amigo-dark/50">{question.reviews.length} reviews</div>
-                </div>
-              </div>
-            </div>
-
-            <ul className="mt-6 space-y-4">
-              {question.reviews.map((r, i) => (
-                <li key={r.name}>
-                  <Reveal delay={i * 0.08}>
-                    <article className="rounded-3xl border border-amigo-border bg-white p-6 shadow-card">
-                      <div className="flex items-start justify-between gap-4">
-                        <div className="flex items-center gap-3">
-                          <Avatar name={r.name} size={40} />
-                          <div className="leading-tight">
-                            <div className="text-[15px] font-bold text-amigo-dark">{r.name}</div>
-                            <div className="text-[13px] text-amigo-dark/50">{r.role}</div>
-                          </div>
-                        </div>
-                        <span className="shrink-0 text-[12px] text-amigo-dark/40">{r.date}</span>
-                      </div>
-                      <Stars rating={r.rating} className="mt-4" />
-                      <p className="mt-2 text-[15px] leading-relaxed text-amigo-dark/75">{r.text}</p>
-                    </article>
-                  </Reveal>
-                </li>
-              ))}
-            </ul>
-          </div>
 
           <a
             href={`/questions/${next.slug}/`}

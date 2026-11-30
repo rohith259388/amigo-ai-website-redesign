@@ -56,6 +56,7 @@ function headFor(seo, { urlFor, OG_IMAGE, SITE_NAME, TWITTER_HANDLE }) {
 }
 
 const app = await import(pathToFileURL(server).href);
+await app.prepare();
 const { seoForRoute, QUESTIONS, CONTENT } = app;
 
 const routes = [
@@ -70,7 +71,8 @@ const routes = [
 
 const template = readFileSync(join(dist, "index.html"), "utf8");
 if (!template.includes("</head>")) throw new Error("dist/index.html has no </head> to write into.");
-const stripped = stripManagedTags(template);
+// The page is readable before any script runs, so the first image and the fonts go ahead of it.
+const stripped = stripManagedTags(template).replace('<script type="module"', '<script type="module" fetchpriority="low"');
 const ROOT = '<div id="root"></div>';
 if (!template.includes(ROOT)) throw new Error(`dist/index.html has no ${ROOT} to render into. Run \`vite build\` first.`);
 // Entrance animations start hidden and need JavaScript to run; without it, show the text.

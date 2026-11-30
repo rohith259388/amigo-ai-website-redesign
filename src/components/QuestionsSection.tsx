@@ -1,9 +1,8 @@
 import { ArrowRight, ArrowUpRight } from "lucide-react";
-import { averageRating, QUESTIONS } from "@/data/questions";
+import { QUESTIONS } from "@/data/questions";
 import { Eyebrow } from "./ui/Brand";
 import { MagneticButton } from "./ui/MagneticButton";
 import { Reveal, TextReveal } from "./ui/Reveal";
-import { Stars } from "./ui/Stars";
 
 const FEATURED = new Set([
   "tell-me-about-yourself",
@@ -31,16 +30,14 @@ export function QuestionsSection() {
           </div>
           <Reveal className="lg:col-span-5" delay={0.15}>
             <p className="text-[18px] leading-relaxed text-amigo-dark/65">
-              {QUESTIONS.length} of the most common interview questions, each with an answer from Amigo and reviews from
-              people who used it.
+              {QUESTIONS.length} of the most common interview questions, each with a suggested approach
+              and an example answer.
             </p>
           </Reveal>
         </div>
 
         <ul className="mt-14 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {featured.map((q, i) => {
-            const rating = averageRating(q);
-            return (
+          {featured.map((q, i) => (
               <li key={q.slug}>
                 <Reveal delay={i * 0.06} className="h-full">
                   <a
@@ -55,15 +52,12 @@ export function QuestionsSection() {
                     </div>
                     <h3 className="mt-5 text-[20px] font-bold leading-snug tracking-[-0.02em] text-amigo-dark">{q.question}</h3>
                     <div className="mt-auto flex items-center gap-2 pt-6 text-[13px] text-amigo-dark/50">
-                      <Stars rating={rating} />
-                      <span className="font-semibold text-amigo-dark">{rating.toFixed(1)}</span>
-                      <span>· {q.reviews.length} reviews</span>
+                      {q.difficulty} · {q.round}
                     </div>
                   </a>
                 </Reveal>
               </li>
-            );
-          })}
+          ))}
         </ul>
 
         <Reveal className="mt-12 flex justify-center" delay={0.1}>

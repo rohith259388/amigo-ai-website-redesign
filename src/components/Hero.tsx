@@ -14,7 +14,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useIsDesktop } from "@/hooks/useMediaQuery";
 import { EASE, SPRING } from "@/lib/motion";
 import { cn } from "@/utils/cn";
-import amigoMonogram from "@/assets/amigo-monogram.png";
+import amigoMonogram from "@/assets/amigo-monogram.webp";
 import { AmigoFloating } from "./ui/AmigoBot";
 import { FloatingChip, type ChipVariant } from "./ui/FloatingChip";
 import { MagneticButton } from "./ui/MagneticButton";
@@ -369,43 +369,27 @@ export function Hero() {
         {/* copy */}
         <motion.div style={{ y: copyY, opacity: copyOpacity }} className="relative z-10 max-w-[680px]">
           <h1 className="headline text-[clamp(3.3rem,7.4vw,6.75rem)] text-amigo-dark">
-            {["Your AI", "Interview", "Companion."].map((line, i) => (
-              <span key={line} className="block overflow-hidden pb-[0.12em] -mb-[0.12em]">
-                <motion.span
-                  className={cn("block", i === 2 && "text-gradient pr-2")}
-                  initial={{ y: "110%" }}
-                  animate={{ y: 0 }}
-                  transition={{ duration: 1.1, ease: EASE, delay: 0.2 + i * 0.12 }}
-                >
-                  {line}
-                </motion.span>
+            {["Your AI", "Interview", "Copilot."].map((line, i) => (
+              <span key={line} className={cn("block pb-[0.12em] -mb-[0.12em]", i === 2 && "text-gradient pr-2")}>
+                {`${line} `}
               </span>
             ))}
           </h1>
 
-          <motion.p
-            initial={{ opacity: 0, y: 18 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.9, ease: EASE, delay: 0.55 }}
-            className="mt-7 max-w-[520px] text-[17px] leading-relaxed text-amigo-dark/65 sm:text-[19px]"
+          <p className="mt-7 max-w-[520px] text-[17px] leading-relaxed text-amigo-dark/65 sm:text-[19px]"
           >
             Build your CV. Apply to jobs. Prepare for interviews. Get help when you need it.
-          </motion.p>
+          </p>
 
-          <motion.div
-            initial={{ opacity: 0, y: 18 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.9, ease: EASE, delay: 0.7 }}
-            className="mt-9 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:gap-3"
-          >
-            <MagneticButton href="/#pricing" size="lg" variant="primary" className="w-full sm:w-auto">
+          <div className="mt-9 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:gap-3">
+            <MagneticButton href="/signup/" size="lg" variant="primary" className="w-full sm:w-auto">
               Get Started Free
               <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-0.5" />
             </MagneticButton>
             <MagneticButton href="/#how-it-works" size="lg" variant="ghost" strength={0.2} className="w-full sm:w-auto">
               See How It Works
             </MagneticButton>
-          </motion.div>
+          </div>
 
           <motion.div
             initial={{ opacity: 0 }}
@@ -465,15 +449,9 @@ export function Hero() {
 
           {/* the companion */}
           <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
-            <motion.div
-              initial={{ opacity: 0, scale: 0.7, y: 40 }}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              transition={{ type: "spring", stiffness: 70, damping: 16, delay: 0.25 }}
-            >
-              <motion.div style={{ x: botX, y: botY, rotate: botRotate }}>
-                <AmigoFloating image={amigoMonogram} size={botSize} glow={false} amplitude={14} duration={6} />
+            <motion.div style={{ x: botX, y: botY, rotate: botRotate }}>
+                <AmigoFloating priority image={amigoMonogram} size={botSize} glow={false} amplitude={14} duration={6} />
               </motion.div>
-            </motion.div>
           </div>
 
           {/* feature chips on an orbit, highlighted 1 → 2 → 3 → 4 */}

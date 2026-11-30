@@ -27,6 +27,22 @@
    "blogPost": [
     {
      "@type": "BlogPosting",
+     "@id": "https://www.amigohelp.ai/blog/ai-assisted-coding-interviews/#article",
+     "headline": "AI-Assisted Coding Interviews: Benefits, Challenges and How to Prepare",
+     "description": "Learn how AI-assisted coding interviews work, the skills employers may assess, their benefits and challenges, and how to prepare effectively.",
+     "datePublished": "2026-11-26",
+     "url": "https://www.amigohelp.ai/blog/ai-assisted-coding-interviews/"
+    },
+    {
+     "@type": "BlogPosting",
+     "@id": "https://www.amigohelp.ai/blog/panel-interview-preparation-guide/#article",
+     "headline": "How to Prepare for a Panel Interview: A Practical Guide for Candidates",
+     "description": "Learn how to prepare for a panel interview with practical tips, common questions, answer examples, and strategies to communicate confidently with multiple interviewers.",
+     "datePublished": "2026-11-26",
+     "url": "https://www.amigohelp.ai/blog/panel-interview-preparation-guide/"
+    },
+    {
+     "@type": "BlogPosting",
      "@id": "https://www.amigohelp.ai/blog/google-hr-interview-questions-and-preparation/#article",
      "headline": "Google HR Interview Round: Questions, What to Expect & How to Prepare",
      "description": "Prepare for Google's HR interview with common behavioural questions, sample answers, Googleyness, leadership tips and practical preparation strategies.",

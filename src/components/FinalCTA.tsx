@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { useIsDesktop } from "@/hooks/useMediaQuery";
 import { EASE, SPRING } from "@/lib/motion";
 import { cn } from "@/utils/cn";
-import amigoMonogram from "@/assets/amigo-monogram.png";
+import amigoMonogram from "@/assets/amigo-monogram.webp";
 import { AmigoFloating } from "./ui/AmigoBot";
 import { FloatingChip } from "./ui/FloatingChip";
 import { MagneticButton } from "./ui/MagneticButton";
@@ -51,7 +51,7 @@ export function FinalCTA() {
           transition={{ duration: 0.8, ease: EASE, delay: 0.3 }}
           className="mt-9"
         >
-          <MagneticButton href="/#pricing" variant="light" size="lg">
+          <MagneticButton href="/signup/" variant="light" size="lg">
             Get Started Free <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-0.5" />
           </MagneticButton>
         </motion.div>

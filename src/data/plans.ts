@@ -19,7 +19,10 @@ export type MinutePlan = {
   features: string[];
 };
 
-export const MINUTE_PLANS: MinutePlan[] = [] = [
+/** The unlimited subscription, shown on the "Monthly" tab. */
+export const MONTHLY_PRICE = { price: "₹1,000.00", original: "₹2,000.00" };
+
+export const MINUTE_PLANS: MinutePlan[] = [
   {
     key: "free",
     name: "Free",

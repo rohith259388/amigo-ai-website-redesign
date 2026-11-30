@@ -33,14 +33,6 @@ export const COMPANY_COLORS: Record<string, string> = {
   Uber: "#111318",
 };
 
-export type Review = {
-  name: string;
-  role: string;
-  rating: number;
-  date: string;
-  text: string;
-};
-
 export type Question = {
   slug: string;
   category: Category;
@@ -58,7 +50,6 @@ export type Question = {
   /** Last updated, e.g. "Sep 12, 2026". */
   date: string;
   answer: { approach: string; example: string; mistakes?: string[]; followUps?: string[] };
-  reviews: Review[];
 };
 
 export const QUESTIONS: Question[] = [
@@ -91,11 +82,6 @@ export const QUESTIONS: Question[] = [
         "What made you start looking for a new role now?",
       ],
     },
-    reviews: [
-      { name: "Priya Nair", role: "Product Analyst", rating: 5, date: "Aug 2026", text: "The present–past–future structure finally made this click. I stopped rambling and got a callback the same week." },
-      { name: "Daniel Okafor", role: "Junior Developer", rating: 5, date: "Jul 2026", text: "I adapted the example almost line by line for my own background. Short, confident and easy to remember under pressure." },
-      { name: "Sofia Marín", role: "Marketing Coordinator", rating: 4, date: "Jun 2026", text: "Really helpful framework. I'd love a version for career changers, but the 90-second rule alone was worth it." },
-    ],
   },
   {
     slug: "greatest-strengths",
@@ -126,11 +112,6 @@ export const QUESTIONS: Question[] = [
         "Which skill are you still working on?",
       ],
     },
-    reviews: [
-      { name: "Marcus Lee", role: "UX Designer", rating: 5, date: "Sep 2026", text: "The claim-plus-proof approach is so simple but I'd never done it. Interviewers actually asked follow-ups instead of moving on." },
-      { name: "Hannah Schulz", role: "Sales Associate", rating: 4, date: "Jul 2026", text: "Good advice on matching strengths to the job description. The example is a bit tech-heavy but easy to adapt." },
-      { name: "Tomás Rivera", role: "Data Analyst", rating: 5, date: "May 2026", text: "Used the numbers-first style from the example. It made my answer feel concrete instead of generic." },
-    ],
   },
   {
     slug: "greatest-weakness",
@@ -161,11 +142,6 @@ export const QUESTIONS: Question[] = [
         "What else do you want to improve this year?",
       ],
     },
-    reviews: [
-      { name: "Aisha Bello", role: "HR Generalist", rating: 5, date: "Aug 2026", text: "As someone who interviews people, this is exactly the kind of answer I hope to hear. Honest and shows growth." },
-      { name: "Liam O'Connor", role: "Software Engineer", rating: 5, date: "Jun 2026", text: "Dropping the fake “perfectionist” answer was scary but it worked. The interviewer said it was refreshing." },
-      { name: "Chen Wei", role: "Operations Manager", rating: 4, date: "Apr 2026", text: "Solid structure. I'd add a reminder to keep it brief — mine ran long the first time I practised." },
-    ],
   },
   {
     slug: "why-should-we-hire-you",
@@ -196,11 +172,6 @@ export const QUESTIONS: Question[] = [
         "How would you measure your success after six months?",
       ],
     },
-    reviews: [
-      { name: "Rachel Adeyemi", role: "Project Manager", rating: 5, date: "Sep 2026", text: "Framing it around their problem changed everything. It felt less like bragging and more like a solution." },
-      { name: "Jonas Berg", role: "Account Executive", rating: 5, date: "Aug 2026", text: "I prepared this answer for three interviews and tweaked the first sentence each time. Great template." },
-      { name: "Meera Pillai", role: "Graduate Engineer", rating: 4, date: "Jun 2026", text: "Harder as a graduate without much experience, but the problem–proof–result idea still helped me structure it." },
-    ],
   },
   {
     slug: "where-do-you-see-yourself-in-five-years",
@@ -231,11 +202,6 @@ export const QUESTIONS: Question[] = [
         "What would make you leave a job sooner than planned?",
       ],
     },
-    reviews: [
-      { name: "Olivia Grant", role: "Customer Success Lead", rating: 4, date: "Jul 2026", text: "Direction over title is a great tip. I used to freeze on this one because I genuinely didn't know." },
-      { name: "Kwame Mensah", role: "Finance Analyst", rating: 5, date: "Jun 2026", text: "Linking my goals to the company's growth made the answer feel sincere. The recruiter commented on it." },
-      { name: "Elena Petrova", role: "QA Engineer", rating: 4, date: "Mar 2026", text: "Useful, though I'd like more examples for non-leadership career paths." },
-    ],
   },
   {
     slug: "do-you-have-any-questions-for-us",
@@ -266,11 +232,6 @@ export const QUESTIONS: Question[] = [
         "Is there anything else you want us to know?",
       ],
     },
-    reviews: [
-      { name: "Samuel Cohen", role: "Business Analyst", rating: 5, date: "Aug 2026", text: "The “what would success look like” question led to a 10-minute conversation. Easily the best part of the interview." },
-      { name: "Grace Kim", role: "Content Designer", rating: 5, date: "Jul 2026", text: "I always ran out of questions. Now I keep this list in my notes app before every call." },
-      { name: "Ravi Shankar", role: "DevOps Engineer", rating: 4, date: "May 2026", text: "Good list. Asking the interviewer what they enjoy felt a bit forced for me, but the others were great." },
-    ],
   },
   {
     slug: "salary-expectations",
@@ -301,11 +262,6 @@ export const QUESTIONS: Question[] = [
         "Would you accept a lower base for more equity or flexibility?",
       ],
     },
-    reviews: [
-      { name: "Nina Hoffmann", role: "Product Manager", rating: 5, date: "Sep 2026", text: "Anchoring on market research instead of my old salary got me a 15% higher offer. Wish I'd known this years ago." },
-      { name: "Ahmed Hassan", role: "Software Engineer", rating: 4, date: "Jul 2026", text: "Clear and practical. I'd have liked more on what to do when they push for a single number." },
-      { name: "Lucy Turner", role: "Recruitment Consultant", rating: 5, date: "Jun 2026", text: "This is how I coach candidates too. Confident, researched and still leaves room to negotiate." },
-    ],
   },
   {
     slug: "why-do-you-want-to-work-here",
@@ -336,11 +292,6 @@ export const QUESTIONS: Question[] = [
         "What do you know about the team you would join?",
       ],
     },
-    reviews: [
-      { name: "Isabella Rossi", role: "Brand Strategist", rating: 5, date: "Aug 2026", text: "Referencing their blog post made the interviewer light up. Specifics really are everything." },
-      { name: "Ethan Brooks", role: "Support Engineer", rating: 4, date: "Jun 2026", text: "Great advice. It does take real research time, but that's the point." },
-      { name: "Fatima Zahra", role: "Recent Graduate", rating: 5, date: "May 2026", text: "I used to say “I love your culture”. This showed me how empty that sounds." },
-    ],
   },
   {
     slug: "why-are-you-leaving-your-current-job",
@@ -371,11 +322,6 @@ export const QUESTIONS: Question[] = [
         "What do you want to avoid in your next role?",
       ],
     },
-    reviews: [
-      { name: "Jake Morrison", role: "Sales Manager", rating: 5, date: "Jul 2026", text: "I was leaving a genuinely bad manager. This helped me talk about it without sounding bitter." },
-      { name: "Ana Souza", role: "Data Scientist", rating: 5, date: "Jun 2026", text: "Towards, not away from — that reframe made my answer so much stronger." },
-      { name: "Victor Lindqvist", role: "Mobile Developer", rating: 4, date: "Apr 2026", text: "Helpful. It would be nice to have an example for being laid off." },
-    ],
   },
   {
     slug: "what-motivates-you",
@@ -406,11 +352,6 @@ export const QUESTIONS: Question[] = [
         "What kind of manager gets the best from you?",
       ],
     },
-    reviews: [
-      { name: "Chloé Martin", role: "Customer Support Lead", rating: 5, date: "Aug 2026", text: "The impact angle felt genuine and gave me a natural story to tell. Great prompt." },
-      { name: "Oscar Nguyen", role: "Frontend Developer", rating: 4, date: "Jul 2026", text: "Good approach, though I'd tailor the example more for less product-focused roles." },
-      { name: "Deborah Ellis", role: "Teacher turned Analyst", rating: 5, date: "May 2026", text: "As a career changer, this helped me show my motivation carries across industries." },
-    ],
   },
   {
     slug: "why-do-you-want-this-role",
@@ -441,11 +382,6 @@ export const QUESTIONS: Question[] = [
         "How does this compare with what you do now?",
       ],
     },
-    reviews: [
-      { name: "Zoe Campbell", role: "Operations Analyst", rating: 5, date: "Sep 2026", text: "Picking three items from the job description is such a practical tip. My answer felt tailored for the first time." },
-      { name: "Mateo Fernández", role: "Backend Engineer", rating: 5, date: "Jul 2026", text: "Structured, clear and easy to adapt. I use this format for every application now." },
-      { name: "Hiro Tanaka", role: "Graduate Designer", rating: 4, date: "Jun 2026", text: "Really helpful for structure. I had to swap in academic projects but it still worked well." },
-    ],
   },
   {
     slug: "explain-the-gap-in-your-resume",
@@ -476,11 +412,6 @@ export const QUESTIONS: Question[] = [
         "How do you expect to get up to speed after time away?",
       ],
     },
-    reviews: [
-      { name: "Laura Bianchi", role: "Returning Professional", rating: 5, date: "Aug 2026", text: "I dreaded this question for months. Brief and unapologetic is exactly the mindset I needed." },
-      { name: "Michael Owusu", role: "IT Support Specialist", rating: 5, date: "Jun 2026", text: "The interviewer spent about ten seconds on it and moved on. That's all I wanted." },
-      { name: "Sara Lindgren", role: "Recruiter", rating: 4, date: "Apr 2026", text: "Good advice. I'd add that it's fine not to share private details if you don't want to." },
-    ],
   },
   {
     slug: "tell-me-about-a-time-you-failed",
@@ -511,11 +442,6 @@ export const QUESTIONS: Question[] = [
         "When did you realise it was going wrong?",
       ],
     },
-    reviews: [
-      { name: "James Patel", role: "Engineering Manager", rating: 5, date: "Sep 2026", text: "Focusing on what changed afterwards is what separates good answers from great ones. Spot on." },
-      { name: "Emily Watson", role: "Marketing Manager", rating: 5, date: "Jul 2026", text: "I finally stopped picking a fake failure. The honest version landed so much better." },
-      { name: "Diego Castillo", role: "Consultant", rating: 4, date: "May 2026", text: "Great STAR example. Mine was less dramatic but the structure still worked." },
-    ],
   },
   {
     slug: "conflict-with-a-coworker",
@@ -546,11 +472,6 @@ export const QUESTIONS: Question[] = [
         "How would your colleague describe what happened?",
       ],
     },
-    reviews: [
-      { name: "Hannah Price", role: "Designer", rating: 5, date: "Aug 2026", text: "The “find the shared goal” step is gold. It works in real life, not just interviews." },
-      { name: "Yusuf Demir", role: "Software Engineer", rating: 4, date: "Jun 2026", text: "Good example. I'd have liked guidance on conflicts that didn't end so neatly." },
-      { name: "Clara Jensen", role: "People Partner", rating: 5, date: "May 2026", text: "Exactly what hiring managers look for: calm, curious and outcome-focused." },
-    ],
   },
   {
     slug: "a-time-you-showed-leadership",
@@ -581,11 +502,6 @@ export const QUESTIONS: Question[] = [
         "How do you motivate people who do not report to you?",
       ],
     },
-    reviews: [
-      { name: "Andre Silva", role: "Team Lead", rating: 5, date: "Sep 2026", text: "Helped me realise I had leadership stories without ever being a manager." },
-      { name: "Rebecca Moore", role: "Nurse turned Project Coordinator", rating: 5, date: "Jul 2026", text: "Loved that it doesn't require a title. My example came from a hospital shift and it still fit perfectly." },
-      { name: "Kenji Sato", role: "Junior Developer", rating: 4, date: "Jun 2026", text: "Useful structure. It took me a while to find the right story, but the example guided me." },
-    ],
   },
   {
     slug: "biggest-professional-achievement",
@@ -616,11 +532,6 @@ export const QUESTIONS: Question[] = [
         "Who else deserves credit?",
       ],
     },
-    reviews: [
-      { name: "Maria Gonzalez", role: "Senior Accountant", rating: 5, date: "Aug 2026", text: "Leading with numbers made my achievement sound as big as it actually was." },
-      { name: "Tom Fischer", role: "Solutions Architect", rating: 5, date: "Jul 2026", text: "Clear and concise. I practised it out loud a few times and felt ready." },
-      { name: "Ifeoma Nwosu", role: "Policy Analyst", rating: 4, date: "May 2026", text: "Good for measurable roles. It took more thought to quantify impact in my field, but it's doable." },
-    ],
   },
   {
     slug: "meeting-a-tight-deadline",
@@ -651,11 +562,6 @@ export const QUESTIONS: Question[] = [
         "Did the rush create technical debt, and how did you handle it?",
       ],
     },
-    reviews: [
-      { name: "Patrick Byrne", role: "Delivery Manager", rating: 5, date: "Sep 2026", text: "Calling out what you chose not to do is such a smart detail. It makes the answer feel senior." },
-      { name: "Julia Kowalski", role: "Event Planner", rating: 4, date: "Jul 2026", text: "Worked well even outside tech. I swapped the regulator for a last-minute venue change." },
-      { name: "Noah Adams", role: "Graduate Analyst", rating: 5, date: "Jun 2026", text: "Great for a first job interview. Simple steps that I could actually remember." },
-    ],
   },
   {
     slug: "receiving-critical-feedback",
@@ -686,11 +592,6 @@ export const QUESTIONS: Question[] = [
         "How do you give critical feedback to others?",
       ],
     },
-    reviews: [
-      { name: "Sophie Laurent", role: "Account Manager", rating: 5, date: "Aug 2026", text: "Showing that the change stuck is the part I always forgot. Great tip." },
-      { name: "Arjun Mehta", role: "Software Engineer", rating: 5, date: "Jun 2026", text: "Honest and humble without being self-critical. Exactly the tone I was going for." },
-      { name: "Beth Collins", role: "Recruiter", rating: 4, date: "Apr 2026", text: "Good answer. I'd encourage keeping the “it stung” line — it makes it human." },
-    ],
   },
   {
     slug: "disagreeing-with-your-manager",
@@ -721,11 +622,6 @@ export const QUESTIONS: Question[] = [
         "When would you escalate a disagreement further?",
       ],
     },
-    reviews: [
-      { name: "Lukas Weber", role: "Backend Developer", rating: 5, date: "Sep 2026", text: "Evidence plus a compromise — this is the only way I've seen disagreements go well." },
-      { name: "Amara Diallo", role: "Operations Lead", rating: 4, date: "Jul 2026", text: "Great example. It would be useful to include one where the manager's call turned out right." },
-      { name: "Grace Liu", role: "Product Designer", rating: 5, date: "Jun 2026", text: "Took the fear out of this question. I don't sound combative anymore." },
-    ],
   },
   {
     slug: "handling-stress-and-pressure",
@@ -756,11 +652,6 @@ export const QUESTIONS: Question[] = [
         "How would you support a teammate who is overwhelmed?",
       ],
     },
-    reviews: [
-      { name: "Chiara Romano", role: "Paramedic turned Ops Coordinator", rating: 5, date: "Aug 2026", text: "“Out of my head and into a plan” is now my motto. A great answer to adapt." },
-      { name: "David Brown", role: "Site Reliability Engineer", rating: 5, date: "Jul 2026", text: "The outage example is realistic. Interviewers love concrete systems over “I work well under pressure”." },
-      { name: "Emma Novak", role: "HR Assistant", rating: 4, date: "May 2026", text: "Helpful. The personal wellbeing line at the end is a nice touch." },
-    ],
   },
   {
     slug: "your-first-90-days",
@@ -791,11 +682,6 @@ export const QUESTIONS: Question[] = [
         "What early win would you look for?",
       ],
     },
-    reviews: [
-      { name: "Laura Chen", role: "Engineering Manager", rating: 5, date: "Sep 2026", text: "Learn, contribute, own — that's the plan I hope every new hire brings. Excellent." },
-      { name: "Omar Farouk", role: "Marketing Lead", rating: 5, date: "Jul 2026", text: "Used this for a senior role and they asked for a copy of my plan afterwards." },
-      { name: "Pia Svensson", role: "Graduate Trainee", rating: 4, date: "Jun 2026", text: "Great structure. For a graduate role I scaled down the 90-day goals and it still worked." },
-    ],
   },
   {
     slug: "prioritising-when-everything-is-urgent",
@@ -826,11 +712,6 @@ export const QUESTIONS: Question[] = [
         "Tell me about a time you got the priority wrong.",
       ],
     },
-    reviews: [
-      { name: "Kevin Murphy", role: "Project Manager", rating: 5, date: "Aug 2026", text: "“Truly urgent vs loudly urgent” — I'm stealing that line forever." },
-      { name: "Nadia Rahman", role: "Executive Assistant", rating: 5, date: "Jul 2026", text: "Bringing a recommendation, not a problem, made me sound so much more senior." },
-      { name: "Felix Wagner", role: "Software Engineer", rating: 4, date: "Apr 2026", text: "Solid method. A tool example like a priority matrix would make it even better." },
-    ],
   },
   {
     slug: "handling-a-difficult-stakeholder",
@@ -861,11 +742,6 @@ export const QUESTIONS: Question[] = [
         "When would you involve your own manager?",
       ],
     },
-    reviews: [
-      { name: "Hassan Ali", role: "Product Owner", rating: 5, date: "Sep 2026", text: "Assuming pressure rather than bad intent changed how I work, not just how I interview." },
-      { name: "Megan Foster", role: "Client Services Manager", rating: 5, date: "Jul 2026", text: "The regular check-in idea is simple and effective. A great example to borrow." },
-      { name: "Rui Costa", role: "Business Analyst", rating: 4, date: "May 2026", text: "Good answer. I'd love tips for stakeholders who skip meetings entirely." },
-    ],
   },
   {
     slug: "handling-ambiguity",
@@ -896,11 +772,6 @@ export const QUESTIONS: Question[] = [
         "How do you explain uncertainty to leadership?",
       ],
     },
-    reviews: [
-      { name: "Tanya Ivanova", role: "Strategy Consultant", rating: 5, date: "Aug 2026", text: "Writing down assumptions is such an underrated tip. My answer felt structured and confident." },
-      { name: "Ben Carter", role: "Startup Founder", rating: 5, date: "Jul 2026", text: "This is exactly what startups want to hear. A great real-world example." },
-      { name: "Aiko Yamamoto", role: "UX Researcher", rating: 4, date: "Jun 2026", text: "Useful. I'd emphasise talking to users even more, but the framework is great." },
-    ],
   },
   {
     slug: "underperforming-teammate",
@@ -931,11 +802,6 @@ export const QUESTIONS: Question[] = [
         "What would you do if your manager did nothing?",
       ],
     },
-    reviews: [
-      { name: "Irene Papadopoulos", role: "Scrum Master", rating: 5, date: "Sep 2026", text: "Curiosity before escalation — exactly the right order. A great example to model." },
-      { name: "Josh Reynolds", role: "Warehouse Supervisor", rating: 4, date: "Jul 2026", text: "Worked well for a non-office role too. Very practical advice." },
-      { name: "Mei Lin", role: "Software Engineer", rating: 5, date: "Jun 2026", text: "I was worried about sounding like I was telling on someone. This framed it perfectly." },
-    ],
   },
   {
     slug: "walk-me-through-a-project",
@@ -966,11 +832,6 @@ export const QUESTIONS: Question[] = [
         "What would you redesign now?",
       ],
     },
-    reviews: [
-      { name: "Raj Kapoor", role: "Senior Engineer", rating: 5, date: "Sep 2026", text: "The “one level deeper on decisions” advice is exactly what gets you through technical rounds." },
-      { name: "Lena Müller", role: "Data Engineer", rating: 5, date: "Aug 2026", text: "Structuring it as problem, constraints, decisions made my project sound far more impressive." },
-      { name: "Chris Evans", role: "Bootcamp Graduate", rating: 4, date: "Jun 2026", text: "A bit advanced for me, but the structure worked well for my bootcamp capstone." },
-    ],
   },
   {
     slug: "staying-up-to-date",
@@ -1001,11 +862,6 @@ export const QUESTIONS: Question[] = [
         "What would you like to learn next?",
       ],
     },
-    reviews: [
-      { name: "Adam Sokolov", role: "Java Developer", rating: 5, date: "Aug 2026", text: "Mentioning a real experiment instead of just “I read blogs” made a big difference." },
-      { name: "Nicole Harper", role: "Digital Marketer", rating: 4, date: "Jul 2026", text: "Good structure. I swapped the sources for marketing newsletters and it worked nicely." },
-      { name: "Samir Haddad", role: "Cloud Engineer", rating: 5, date: "May 2026", text: "Short, specific and credible. Exactly how I want to answer." },
-    ],
   },
   {
     slug: "explaining-tech-to-non-technical-people",
@@ -1036,11 +892,6 @@ export const QUESTIONS: Question[] = [
         "Tell me about a time a technical misunderstanding caused a problem.",
       ],
     },
-    reviews: [
-      { name: "Victoria Hughes", role: "Solutions Engineer", rating: 5, date: "Sep 2026", text: "The waiter analogy has already saved me in three customer calls. Brilliant." },
-      { name: "Paolo Ricci", role: "Technical Writer", rating: 5, date: "Jul 2026", text: "Love the “demonstrate it live” approach instead of just describing it." },
-      { name: "Yuki Mori", role: "Junior Data Analyst", rating: 4, date: "Jun 2026", text: "Really helpful. More analogies for other concepts would be amazing." },
-    ],
   },
   {
     slug: "design-a-rate-limiter",
@@ -1071,11 +922,6 @@ export const QUESTIONS: Question[] = [
         "How would you test it?",
       ],
     },
-    reviews: [
-      { name: "Martin Novak", role: "Staff Engineer", rating: 5, date: "Sep 2026", text: "Clarify first, then trade-offs — textbook system design. The fail-open detail is a great touch." },
-      { name: "Jasmine Wright", role: "Backend Developer", rating: 5, date: "Aug 2026", text: "I got this exact question the week after reading it and walked through token bucket and Redis confidently." },
-      { name: "Oleg Petrov", role: "Software Engineer", rating: 4, date: "Jun 2026", text: "Great answer. A short comparison with sliding windows would make it perfect." },
-    ],
   },
   {
     slug: "debugging-a-production-issue",
@@ -1106,17 +952,8 @@ export const QUESTIONS: Question[] = [
         "Who do you keep informed during an incident, and how often?",
       ],
     },
-    reviews: [
-      { name: "Sanjay Rao", role: "SRE Lead", rating: 5, date: "Aug 2026", text: "Stabilise before you investigate — the most important rule, and so many candidates miss it." },
-      { name: "Katie Morgan", role: "Full-Stack Developer", rating: 5, date: "Jul 2026", text: "Mentioning blameless postmortems impressed my interviewer. A great detail to include." },
-      { name: "Bruno Almeida", role: "Support Engineer", rating: 4, date: "May 2026", text: "Solid process. Adding a concrete incident story would make it even stronger." },
-    ],
   },
 ];
-
-export function averageRating(q: Question) {
-  return q.reviews.reduce((sum, r) => sum + r.rating, 0) / q.reviews.length;
-}
 
 export function companiesByCount() {
   const counts = new Map<string, number>();

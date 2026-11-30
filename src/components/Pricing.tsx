@@ -1,7 +1,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, Check, Clock, Gift, Infinity as InfinityIcon, Rocket, Sparkles, Zap, type LucideIcon } from "lucide-react";
 import { useEffect, useState } from "react";
-import { MINUTE_PLANS as PLAN_PRICING, type MinutePlan } from "@/data/plans";
+import { MINUTE_PLANS as PLAN_PRICING, MONTHLY_PRICE, type MinutePlan } from "@/data/plans";
 import { EASE } from "@/lib/motion";
 import { cn } from "@/utils/cn";
 import { onPricingViewRequest, readRequestedPricingView } from "@/utils/pricingView";
@@ -16,8 +16,7 @@ const MINUTE_PLANS: PlanCardData[] = PLAN_PRICING.map((plan) => ({ ...plan, Icon
 const MONTHLY_PLAN = {
   name: "Unlimited",
   tag: "Monthly Subscription, No Annual Contract",
-  original: "₹2,000.00",
-  price: "₹1,000.00",
+  ...MONTHLY_PRICE,
   currency: "INR per month",
   billing: "Billed monthly, cancel anytime",
   save: "SAVE 50%",
@@ -177,11 +176,11 @@ function PlanCard({ plan: p, delay }: { plan: PlanCardData; delay: number }) {
 
         <div className="mt-8">
           {p.key === "free" ? (
-            <MagneticButton href="/" variant={p.featured ? "light" : "ghost"} size="md" className="w-full" strength={0.15}>
+            <MagneticButton href="/signup/" variant={p.featured ? "light" : "ghost"} size="md" className="w-full" strength={0.15}>
               {p.cta} <ArrowRight size={16} />
             </MagneticButton>
           ) : (
-            <MagneticButton href="/" variant={p.featured ? "gradient" : "primary"} size="md" className="w-full" strength={0.15}>
+            <MagneticButton href="/signup/" variant={p.featured ? "gradient" : "primary"} size="md" className="w-full" strength={0.15}>
               {p.cta} <ArrowRight size={16} />
             </MagneticButton>
           )}
@@ -239,7 +238,7 @@ function MonthlyCard() {
       </ul>
 
       <div className="relative mt-8">
-        <MagneticButton href="/" variant="gradient" size="md" className="w-full" strength={0.15}>
+        <MagneticButton href="/signup/" variant="gradient" size="md" className="w-full" strength={0.15}>
           {p.cta} <ArrowRight size={16} />
         </MagneticButton>
       </div>

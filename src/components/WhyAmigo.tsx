@@ -11,7 +11,6 @@ type Benefit = {
   Icon: LucideIcon;
   span: string;
   dark?: boolean;
-  videoUrl?: string;
 };
 
 const BENEFITS: Benefit[] = [
@@ -23,7 +22,6 @@ const BENEFITS: Benefit[] = [
     Icon: FileText,
     span: "lg:col-span-4",
     dark: true,
-    videoUrl: "/videos/resume-building-typing.mp4",
   },
   {
     n: "02",
@@ -32,7 +30,6 @@ const BENEFITS: Benefit[] = [
     detail: "Amigo surfaces roles that genuinely fit and drafts applications you approve in one look.",
     Icon: Send,
     span: "lg:col-span-2",
-    videoUrl: "/videos/job-searching-scrolling.mp4",
   },
   {
     n: "03",
@@ -41,7 +38,6 @@ const BENEFITS: Benefit[] = [
     detail: "Rehearse the questions this company actually asks, with feedback that adapts to you.",
     Icon: Target,
     span: "lg:col-span-2",
-    videoUrl: "/videos/interview-prep-thinking.mp4",
   },
   {
     n: "04",
@@ -50,7 +46,6 @@ const BENEFITS: Benefit[] = [
     detail: "Real-time suggestions from Amigo — and a Buddy who has your back when it matters most.",
     Icon: MessagesSquare,
     span: "lg:col-span-4",
-    videoUrl: "/videos/interview-confidence-talking.mp4",
   },
 ];
 
@@ -123,21 +118,6 @@ export function WhyAmigo() {
                     </p>
                   </div>
 
-                  {b.videoUrl && (
-                    <div 
-                      className="absolute right-0 bottom-0 top-0 w-[60%] opacity-30 pointer-events-none overflow-hidden"
-                      style={{ WebkitMaskImage: "linear-gradient(to left, black 20%, transparent)" }}
-                    >
-                      <video
-                        src={b.videoUrl}
-                        autoPlay
-                        loop
-                        muted
-                        playsInline
-                        className="w-full h-full object-cover"
-                      />
-                    </div>
-                  )}
                 </div>
               </Reveal>
             </li>

@@ -1,7 +1,7 @@
 import { motion, useInView, useReducedMotion } from "framer-motion";
 import { DollarSign, Eye, Heart } from "lucide-react";
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
-import amigoMonogram from "@/assets/amigo-monogram.png";
+import amigoMonogram from "@/assets/amigo-monogram.webp";
 import { SPRING } from "@/lib/motion";
 import { AmigoFloating } from "../ui/AmigoBot";
 import { Wave } from "../ui/Brand";
@@ -173,6 +173,9 @@ export function CreatorStudio() {
                 </div>
                 <img
                   src={amigoMonogram}
+                  width={480}
+                  height={638}
+                  loading="lazy"
                   alt=""
                   className="absolute left-1/2 top-[48%] w-[70%] -translate-x-1/2 -translate-y-1/2 select-none"
                   draggable={false}

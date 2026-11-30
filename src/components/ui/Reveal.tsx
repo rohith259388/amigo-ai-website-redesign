@@ -62,7 +62,7 @@ export function TextReveal({
             animate={inView ? { y: 0, rotate: 0 } : undefined}
             transition={{ duration: 1.1, ease: EASE, delay: delay + i * 0.1 }}
           >
-            {line}
+            {line}{" "}
           </motion.span>
         </span>
       ))}

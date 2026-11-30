@@ -9,18 +9,22 @@
 
 import { contentFor } from "@/content";
 import { HOME_FAQS, LINKEDIN_FAQS, REFERRAL_FAQS } from "@/data/faqs";
-import { MINUTE_PLANS } from "@/data/plans";
+import { MINUTE_PLANS, MONTHLY_PRICE } from "@/data/plans";
 import { QUESTIONS } from "@/data/questions";
 import type { Route } from "@/hooks/useRoute";
 import { breadcrumbs, clamp, faqPage, type JsonLd, type SeoMeta, SITE_NAME, SITE_URL, urlFor } from "./seo";
 
 const QUESTIONS_CRUMB = { name: "Interview questions", path: "/questions" };
 
-/** Display prices are strings like "₹1,497.43"; only the INR plans go into the offer range. */
+/**
+ * Display prices are strings like "₹1,497.43". The range covers every plan on the
+ * pricing section: the free tier (zero in any currency), the INR packs and the
+ * monthly subscription.
+ */
 function inrPrices(): number[] {
-  return MINUTE_PLANS.filter((plan) => plan.currency === "INR")
+  return [...MINUTE_PLANS, MONTHLY_PRICE]
     .map((plan) => Number(plan.price.replace(/[^\d.]/g, "")))
-    .filter((price) => Number.isFinite(price) && price > 0)
+    .filter((price) => Number.isFinite(price))
     .sort((a, b) => a - b);
 }
 

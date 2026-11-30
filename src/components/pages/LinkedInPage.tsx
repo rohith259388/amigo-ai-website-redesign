@@ -149,7 +149,7 @@ function Hero() {
           </motion.p>
 
           <motion.div {...fadeUp(0.28)} className="mt-8 flex flex-col items-center gap-3 sm:flex-row">
-            <MagneticButton href="/#pricing" variant="gradient" size="lg">
+            <MagneticButton href="/signup/" variant="gradient" size="lg">
               Score My Profile
               <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-0.5" />
             </MagneticButton>
@@ -484,7 +484,7 @@ function FinalCta() {
         </Reveal>
         <Reveal delay={0.2} className="w-full">
           <a
-            href="/#pricing"
+            href="/signup/"
             className="mx-auto mt-12 inline-flex w-full max-w-[448px] items-center justify-center gap-2 rounded-full bg-[linear-gradient(90deg,#6C2BD9,#A855F7,#6C2BD9)] bg-[length:200%_100%] px-8 py-5 text-[18px] font-bold text-white shadow-[0_28px_80px_-20px_rgba(124,58,237,0.7)] transition-[background-position] duration-500 hover:bg-right"
           >
             <Zap size={20} fill="currentColor" /> Score My Profile

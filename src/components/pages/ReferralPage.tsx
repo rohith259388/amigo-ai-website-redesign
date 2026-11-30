@@ -34,7 +34,7 @@ import { cn } from "@/utils/cn";
 import { copyText } from "@/utils/copyText";
 import { Reveal } from "../ui/Reveal";
 
-const CONTACT_EMAIL = "hello@amigo.app";
+const CONTACT_EMAIL = "support@amigohelp.ai";
 const DEMO_LINK = "amigo.ai/r/jane-doe";
 
 // In-page jumps use scrollIntoView: a plain "#apply" href would change the hash and send the router home.
@@ -905,6 +905,14 @@ function Faq() {
 
               <div className="relative flex min-h-[320px] flex-col overflow-hidden bg-[linear-gradient(135deg,var(--color-amigo-surface),var(--c-card),var(--color-amigo-pale))] p-7 sm:p-9" role="tabpanel">
                 <HelpCircle aria-hidden size={140} className="pointer-events-none absolute -right-4 -top-4 text-amigo-pale" />
+                {FAQS.map(
+                  (f, i) =>
+                    i !== active && (
+                      <p key={f.q} hidden>
+                        {f.q} {f.a}
+                      </p>
+                    )
+                )}
                 <AnimatePresence mode="wait">
                   <motion.div
                     key={active}

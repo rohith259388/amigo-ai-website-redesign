@@ -14,10 +14,9 @@ const SITE_URL = "https://www.amigohelp.ai";
 const source = readFileSync(resolve(root, "src/data/questions.ts"), "utf8");
 
 // Each entry in QUESTIONS opens with its slug, and carries the date shown on the page.
-const questions = [...source.matchAll(/slug:\s*"([\w-]+)"[\s\S]*?date:\s*"([^"]+)"/g)].map(([, slug, date]) => ({
-  slug,
-  date,
-}));
+const questions = [
+  ...source.matchAll(/slug:\s*"([\w-]+)"[\s\S]*?question:\s*"([^"]+)"[\s\S]*?date:\s*"([^"]+)"/g),
+].map(([, slug, question, date]) => ({ slug, question, date }));
 
 if (!questions.length) {
   throw new Error("No questions found in src/data/questions.ts — check the slug/date pattern in this script.");
@@ -63,4 +62,25 @@ ${body}
 `;
 
 writeFileSync(resolve(root, "public/sitemap.xml"), xml);
+
+// /llms.txt: the same pages as a plain list, for tools that read it. Google Search ignores it.
+const link = (title, path, note) => `- [${title}](${SITE_URL}${path})${note ? `: ${note}` : ""}`;
+const group = (title, lines) => `## ${title}\n\n${lines.join("\n")}\n`;
+const section = (name) => content.filter((page) => page.path.split("/")[1] === name);
+const llms = [
+  "# Amigo\n",
+  "> AI interview copilot and career companion: build a job-ready CV, apply to matched roles and get answers during live interviews.\n",
+  group("Main pages", [
+    link("Home", "/"),
+    link("Interview questions", "/questions/"),
+    link("LinkedIn profile score", "/linkedin/"),
+    link("Referral program", "/referral/"),
+    link("Creator program", "/creators/"),
+  ]),
+  ...[["pricing", "Pricing"], ["docs", "Docs"], ["compare", "Comparisons"], ["blog", "Blog"]].map(([name, title]) =>
+    group(title, section(name).map((page) => link(page.h1, `${page.path}/`, page.description))),
+  ),
+  group("Interview questions and answers", questions.map((q) => link(q.question, `/questions/${q.slug}/`))),
+].join("\n");
+writeFileSync(resolve(root, "public/llms.txt"), llms);
 console.log(`sitemap.xml: ${urls.length} URLs (${questions.length} question pages, ${content.length} content pages)`);

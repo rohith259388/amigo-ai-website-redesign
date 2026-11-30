@@ -30,7 +30,7 @@ import {
 } from "lucide-react";
 import { useState, type FormEvent } from "react";
 import { cn } from "@/utils/cn";
-import amigoMonogram from "@/assets/amigo-monogram.png";
+import amigoMonogram from "@/assets/amigo-monogram.webp";
 import { AmigoBot } from "../ui/AmigoBot";
 import { Avatar, Eyebrow } from "../ui/Brand";
 import { MagneticButton } from "../ui/MagneticButton";
@@ -179,7 +179,7 @@ function ApplyForm({
   const onSubmit = (e: FormEvent) => {
     e.preventDefault();
     const body = `Name: ${name}\nEmail: ${email}\nInstagram / YouTube / TikTok ID: ${handle}`;
-    window.location.href = `mailto:hello@amigo.app?subject=${encodeURIComponent(
+    window.location.href = `mailto:support@amigohelp.ai?subject=${encodeURIComponent(
       "Creator program application"
     )}&body=${encodeURIComponent(body)}`;
     setSent(true);

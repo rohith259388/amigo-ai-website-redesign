@@ -5,7 +5,7 @@ import { sectionId } from "@/hooks/useRoute";
 import { useTheme } from "@/hooks/useTheme";
 import { EASE, SNAPPY } from "@/lib/motion";
 import { cn } from "@/utils/cn";
-import amigoMonogram from "@/assets/amigo-monogram.png";
+import amigoMonogram from "@/assets/amigo-monogram.webp";
 import { AmigoBot } from "./ui/AmigoBot";
 import { LiveDot, Logo } from "./ui/Brand";
 import { MagneticButton } from "./ui/MagneticButton";
@@ -59,7 +59,7 @@ export function Navbar({ activeHref }: { activeHref: string | null }) {
         <div className="mx-auto w-full max-w-[1560px] px-5 sm:px-8 min-[1400px]:px-5">
           <nav
             className={cn(
-              "mt-3 flex h-[60px] items-center justify-between rounded-full px-6 transition-all duration-500 sm:mt-4",
+              "mt-3 flex h-[60px] items-center justify-between rounded-full px-6 transition-all duration-500 sm:mt-4 min-[1400px]:max-[1599px]:px-3",
               scrolled && !open ? "glass shadow-card" : "border border-transparent bg-transparent"
             )}
           >
@@ -76,7 +76,7 @@ export function Navbar({ activeHref }: { activeHref: string | null }) {
                       <a
                         href={l.href}
                         className={cn(
-                          "group relative flex items-center gap-1.5 rounded-full px-3.5 py-2 text-[13px] font-semibold ring-1 transition-all duration-300 whitespace-nowrap",
+                          "group relative flex items-center gap-1.5 rounded-full px-3.5 py-2 text-[13px] font-semibold ring-1 min-[1400px]:max-[1599px]:px-2.5 transition-all duration-300 whitespace-nowrap",
                           isActive
                             ? "bg-amigo-purple text-white shadow-glow ring-transparent"
                             : "bg-amigo-pale text-amigo-purple ring-amigo-purple/25 hover:shadow-glow hover:ring-amigo-purple/50"
@@ -94,7 +94,7 @@ export function Navbar({ activeHref }: { activeHref: string | null }) {
                     <a
                       href={l.href}
                       className={cn(
-                        "relative block rounded-full px-2 py-2 text-[13px] font-medium transition-colors duration-300 whitespace-nowrap",
+                        "relative block rounded-full px-2 min-[1400px]:max-[1599px]:px-1.5 py-2 text-[13px] font-medium transition-colors duration-300 whitespace-nowrap",
                         isActive ? "text-amigo-dark" : "text-amigo-dark/60 hover:text-amigo-dark"
                       )}
                     >
@@ -114,16 +114,16 @@ export function Navbar({ activeHref }: { activeHref: string | null }) {
 
             <div className="relative z-10 flex items-center gap-2">
               <a
-                href="#login"
+                href="/login/"
                 className={cn(
-                  "hidden rounded-full px-4 py-2 text-[13px] font-semibold transition-colors min-[640px]:max-[1399px]:inline-flex min-[1600px]:inline-flex whitespace-nowrap",
+                  "hidden rounded-full px-4 py-2 text-[13px] font-semibold transition-colors min-[640px]:inline-flex min-[1400px]:max-[1599px]:px-1.5 whitespace-nowrap",
                   open ? "text-white/80 hover:text-white" : "text-amigo-dark/65 hover:text-amigo-dark"
                 )}
               >
                 Log in
               </a>
               <ThemeToggle onDark={open} />
-              <MagneticButton variant="gradient" size="sm" href="/#pricing" className="hidden sm:inline-flex whitespace-nowrap">
+              <MagneticButton variant="gradient" size="sm" href="/signup/" className="hidden sm:inline-flex whitespace-nowrap">
                 Try for free
               </MagneticButton>
               <button
@@ -208,11 +208,11 @@ function MobileMenu({ onClose }: { onClose: () => void }) {
           <div>
             <p className="mb-4 text-[14px] text-white/50">Your AI job-search companion.</p>
             <div className="flex flex-wrap items-center gap-3">
-              <MagneticButton variant="gradient" href="/#pricing" onClick={onClose}>
+              <MagneticButton variant="gradient" href="/signup/" onClick={onClose}>
                 Try for free
               </MagneticButton>
               <a
-                href="#login"
+                href="/login/"
                 onClick={onClose}
                 className="text-[14px] font-semibold text-white/70 transition-colors hover:text-white"
               >

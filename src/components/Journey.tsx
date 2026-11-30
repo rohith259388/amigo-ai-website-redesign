@@ -13,7 +13,7 @@ import { useEffect, useRef, useState, type ComponentType } from "react";
 import { useIsDesktop } from "@/hooks/useMediaQuery";
 import { clamp, EASE } from "@/lib/motion";
 import { requestPricingView } from "@/utils/pricingView";
-import amigoMonogram from "@/assets/amigo-monogram.png";
+import amigoMonogram from "@/assets/amigo-monogram.webp";
 import { AmigoBot, AmigoFloating, type BotMood } from "./ui/AmigoBot";
 import { Eyebrow } from "./ui/Brand";
 import { TextReveal } from "./ui/Reveal";

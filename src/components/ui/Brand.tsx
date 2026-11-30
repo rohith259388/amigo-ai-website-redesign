@@ -1,6 +1,6 @@
 import { useId, type CSSProperties, type ReactNode } from "react";
 import { cn } from "@/utils/cn";
-import amigoMonogram from "@/assets/amigo-monogram.png";
+import amigoMonogram from "@/assets/amigo-monogram.webp";
 
 /* ---------- Amigo monogram (brand signature) ---------- */
 export function Bolt({
@@ -15,6 +15,9 @@ export function Bolt({
     <img
       src={amigoMonogram}
       alt=""
+      width={480}
+      height={638}
+      loading="lazy"
       className={cn("h-5 w-5 object-contain", className)}
       style={style}
       aria-hidden
@@ -36,14 +39,20 @@ export function Logo({
   return (
     <>
       <img
-        src="https://res.cloudinary.com/ddr8ylakx/image/upload/v1789971456/Amigo_Logo_4_b1jkuc.png"
+        src="https://res.cloudinary.com/ddr8ylakx/image/upload/f_auto,q_auto,w_400/v1789971456/Amigo_Logo_4_b1jkuc.png"
         alt="Amigo Logo"
-        className={cn("object-contain", forceLight ? "hidden" : "dark:hidden", compact ? "h-8" : "h-10", className)}
+        width={400}
+        height={129}
+        loading="lazy"
+        className={cn("w-auto object-contain", forceLight ? "hidden" : "dark:hidden", compact ? "h-8" : "h-10", className)}
       />
       <img
-        src="https://res.cloudinary.com/ddr8ylakx/image/upload/v1790568980/Amigo_Logo_5_zfvcra.png"
+        src="https://res.cloudinary.com/ddr8ylakx/image/upload/f_auto,q_auto,w_400/v1790568980/Amigo_Logo_5_zfvcra.png"
         alt="Amigo Logo"
-        className={cn("object-contain", forceLight ? "block" : "hidden dark:block", compact ? "h-8" : "h-10", className)}
+        width={400}
+        height={129}
+        loading="lazy"
+        className={cn("w-auto object-contain", forceLight ? "block" : "hidden dark:block", compact ? "h-8" : "h-10", className)}
       />
     </>
   );

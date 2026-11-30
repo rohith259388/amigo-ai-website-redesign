@@ -8,7 +8,7 @@ import { Avatar, Bolt, Eyebrow, LiveDot, Wave } from "./ui/Brand";
 import { MagneticButton } from "./ui/MagneticButton";
 import { Reveal, TextReveal } from "./ui/Reveal";
 
-const BRIEF_ICON = "https://res.cloudinary.com/ddr8ylakx/image/upload/v1790406127/Amigo_Help_AI_Favicon_geib8p.svg";
+const BRIEF_ICON = "https://res.cloudinary.com/ddr8ylakx/image/upload/f_auto,q_auto,w_96/v1790406127/Amigo_Help_AI_Favicon_geib8p.svg";
 
 const QA = {
   category: "Frontend & Fullstack",
@@ -97,7 +97,7 @@ export function InterviewSection() {
             <Eyebrow tone="purple">Interview</Eyebrow>
             <TextReveal
               className="headline mt-4 text-[clamp(1.9rem,3.4vw,3.1rem)] text-amigo-dark"
-              lines={["When the Interview Starts,", <span key="g" className="text-gradient pr-2">Amigo Is There.</span>]}
+              lines={["Real-Time AI", <span key="g" className="text-gradient pr-2">Interview Assistant.</span>]}
             />
           </div>
           <Reveal delay={0.15} className="max-w-[400px]">
@@ -105,7 +105,7 @@ export function InterviewSection() {
               Amigo hears the question, writes the answer and keeps going through technical, behavioural and coding
               rounds alike. Private to you, on top of any call.
             </p>
-            <MagneticButton href="/#pricing" size="md" className="mt-6">
+            <MagneticButton href="/signup/" size="md" className="mt-6">
               Try for Free
               <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-0.5" />
             </MagneticButton>
@@ -121,7 +121,7 @@ export function InterviewSection() {
           >
             <div className="flex items-center justify-between border-b border-white/10 px-6 py-3.5 text-[13px] font-medium text-white/70">
               <span className="flex items-center gap-2.5">
-                <img src="https://res.cloudinary.com/ddr8ylakx/image/upload/v1790570367/zoom-seeklogo_rqyebs.png" alt="Zoom" loading="lazy" decoding="async" className="h-12 w-12 shrink-0 rounded-md object-contain" />
+                <img src="https://res.cloudinary.com/ddr8ylakx/image/upload/f_auto,q_auto,w_96/v1790570367/zoom-seeklogo_rqyebs.png" alt="Zoom" width={48} height={48} loading="lazy" decoding="async" className="h-12 w-12 shrink-0 rounded-md object-contain" />
                 Technical Interview · Nexa Labs
               </span>
               <span className="flex items-center gap-2.5">
@@ -158,7 +158,7 @@ export function InterviewSection() {
                 {/* toolbar */}
                 <div className="flex flex-wrap items-center gap-2 border-b border-amigo-dark/[0.07] px-3 py-3 sm:px-4">
                   <span className="flex items-center gap-2 rounded-[14px] border border-amigo-border bg-amigo-surface px-3 py-2 text-[12.5px] font-semibold text-amigo-dark/75">
-                    <img src={BRIEF_ICON} alt="" draggable={false} className="h-[22px] w-auto shrink-0 select-none" /> Brief
+                    <img src={BRIEF_ICON} alt="" width={96} height={77} loading="lazy" draggable={false} className="h-[22px] w-auto shrink-0 select-none" /> Brief
                   </span>
                   <span
                     className={cn(

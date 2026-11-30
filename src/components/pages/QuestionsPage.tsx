@@ -11,14 +11,12 @@ import {
   Layers,
   LayoutGrid,
   ListFilter,
-  MessageCircle,
   Search,
   TrendingUp,
   X,
 } from "lucide-react";
 import { useMemo, useState, type ComponentType, type ReactNode } from "react";
 import {
-  averageRating,
   CATEGORIES,
   COMPANIES,
   companiesByCount,
@@ -38,7 +36,7 @@ import { CompanyMark } from "../ui/CompanyMark";
 import { MagneticButton } from "../ui/MagneticButton";
 import { Reveal, TextReveal } from "../ui/Reveal";
 
-const TABS = ["Most Popular", "Latest", "Top Rated"] as const;
+const TABS = ["Most Popular", "Latest"] as const;
 type Tab = (typeof TABS)[number];
 
 const DIFFICULTY_COLOR: Record<string, string> = {
@@ -91,7 +89,6 @@ export function QuestionsPage() {
     const sorters: Record<Tab, (a: Question, b: Question) => number> = {
       "Most Popular": (a, b) => b.solved - a.solved,
       Latest: (a, b) => Date.parse(b.date) - Date.parse(a.date),
-      "Top Rated": (a, b) => averageRating(b) - averageRating(a) || b.reviews.length - a.reviews.length,
     };
     return [...matched].sort(sorters[tab]);
   }, [filters, needle, tab]);
@@ -115,8 +112,8 @@ export function QuestionsPage() {
           />
           <Reveal delay={0.15}>
             <p className="mt-6 max-w-[560px] text-[18px] leading-relaxed text-amigo-dark/65">
-              Filter by company, round or seniority — then see how Amigo would answer, and what people who used that
-              answer thought.
+              Filter by company, round or seniority — then see how Amigo would answer, with an example and the mistakes
+              to avoid.
             </p>
           </Reveal>
         </div>
@@ -314,7 +311,7 @@ export function QuestionsPage() {
               <p className="mt-3 text-[15px] leading-relaxed text-white/70">
                 Rehearse one question a day with Amigo, get instant feedback and keep your streak alive.
               </p>
-              <MagneticButton href="/#pricing" variant="light" className="mt-5 w-full justify-center">
+              <MagneticButton href="/signup/" variant="light" className="mt-5 w-full justify-center">
                 Start practising
                 <ArrowRight size={16} />
               </MagneticButton>
@@ -329,7 +326,6 @@ export function QuestionsPage() {
 /* ---------- Question card ---------- */
 
 function QuestionCard({ question: q }: { question: Question }) {
-  const rating = averageRating(q);
   return (
     <a
       href={`/questions/${q.slug}/`}
@@ -367,13 +363,7 @@ function QuestionCard({ question: q }: { question: Question }) {
           <Heart size={14} className="transition-colors group-hover:text-amigo-purple" /> {q.likes}
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <MessageCircle size={14} /> {q.reviews.length}
-        </span>
-        <span className="inline-flex items-center gap-1.5">
           <Eye size={14} /> {q.solved.toLocaleString()} people practised
-        </span>
-        <span className="inline-flex items-center gap-1.5 font-semibold text-amigo-dark/70">
-          ★ {rating.toFixed(1)}
         </span>
         <span className="ml-auto text-amigo-dark/40">{q.date}</span>
       </div>

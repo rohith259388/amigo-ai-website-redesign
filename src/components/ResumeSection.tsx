@@ -99,7 +99,7 @@ export function ResumeSection() {
         <div className="min-w-0 lg:sticky lg:top-32">
           <TextReveal
             className="headline text-[clamp(2.1rem,3.6vw,3.5rem)] text-amigo-dark"
-            lines={["A Resume,", <span key="g" className="text-gradient pr-2">Built for the Job.</span>]}
+            lines={["AI Resume Builder,", <span key="g" className="text-gradient pr-2">Tailored to Each Job.</span>]}
           />
           <Reveal delay={0.15}>
             <p className="mt-6 max-w-[460px] text-[18px] leading-relaxed text-amigo-dark/65">
@@ -152,7 +152,7 @@ export function ResumeSection() {
             </ol>
           </Reveal>
           <Reveal delay={0.3}>
-            <MagneticButton href="/#pricing" size="lg" className="mt-8">
+            <MagneticButton href="/signup/" size="lg" className="mt-8">
               Build Resume
               <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-0.5" />
             </MagneticButton>

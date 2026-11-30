@@ -14,6 +14,8 @@ export type BotProps = {
   disc?: boolean;
   blink?: boolean;
   image?: string;
+  /** Set on the one image visible first: it loads ahead of everything else. */
+  priority?: boolean;
 };
 
 /**
@@ -29,6 +31,7 @@ export function AmigoBot({
   disc = true,
   blink = true,
   image,
+  priority,
 }: BotProps) {
   const uid = useId().replace(/[^a-zA-Z0-9]/g, "");
   const id = (n: string) => `${uid}-${n}`;
@@ -43,6 +46,8 @@ export function AmigoBot({
         alt="Amigo, your AI companion"
         width={size}
         height={size}
+        loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : undefined}
         className={cn("select-none object-contain", className)}
         style={style}
         draggable={false}

@@ -3,7 +3,7 @@ import { Mic, MicOff, MonitorUp, PhoneOff, Sparkles, ThumbsUp, Video } from "luc
 import { useRef, useState, type ReactNode } from "react";
 import { EASE, SPRING } from "@/lib/motion";
 import { cn } from "@/utils/cn";
-import amigoMonogram from "@/assets/amigo-monogram.png";
+import amigoMonogram from "@/assets/amigo-monogram.webp";
 import { AmigoBot } from "../ui/AmigoBot";
 import { Avatar, Bolt, Eyebrow, LiveDot, Wave } from "../ui/Brand";
 import { Typewriter } from "../ui/Typewriter";

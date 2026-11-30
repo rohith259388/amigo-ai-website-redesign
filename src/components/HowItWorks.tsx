@@ -2,7 +2,7 @@ import { AnimatePresence, motion, useInView, useReducedMotion } from "framer-mot
 import { useEffect, useLayoutEffect, useRef, useState, type ComponentType } from "react";
 import { EASE } from "@/lib/motion";
 import { cn } from "@/utils/cn";
-import amigoMonogram from "@/assets/amigo-monogram.png";
+import amigoMonogram from "@/assets/amigo-monogram.webp";
 import { AmigoBot, type BotMood } from "./ui/AmigoBot";
 import { Eyebrow } from "./ui/Brand";
 import { TextReveal } from "./ui/Reveal";

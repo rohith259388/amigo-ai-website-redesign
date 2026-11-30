@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { contentSummary } from "@/content";
+import { loadPage } from "@/pages";
 
 export type Route =
   | { name: "home" }
@@ -77,7 +78,19 @@ export function useRoute(initialPath?: string) {
   const [route, setRoute] = useState(() => parsePath(initialPath ?? window.location.pathname));
 
   useEffect(() => {
-    const onPopState = () => setRoute(parsePath(window.location.pathname));
+    // The latest navigation wins if an earlier page is still downloading.
+    let latest = 0;
+    const show = (pathname: string) => {
+      const next = parsePath(pathname);
+      const id = ++latest;
+      loadPage(next.name).then(
+        () => id === latest && setRoute(next),
+        // The chunk is gone (a newer deploy, or offline): let the browser load the page itself.
+        () => window.location.reload()
+      );
+    };
+
+    const onPopState = () => show(window.location.pathname);
 
     const onClick = (event: MouseEvent) => {
       const url = shouldRouteClick(event);
@@ -97,7 +110,7 @@ export function useRoute(initialPath?: string) {
         window.scrollTo({ top: 0, behavior: "instant" });
         return;
       }
-      setRoute(parsePath(url.pathname));
+      show(url.pathname);
     };
 
     window.addEventListener("popstate", onPopState);

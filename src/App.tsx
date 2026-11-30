@@ -1,9 +1,7 @@
 import { MotionConfig } from "framer-motion";
 import { useLayoutEffect } from "react";
-import { AutoApplyAnnouncement } from "./components/AutoApplyAnnouncement";
 import { AutoApplySection } from "./components/AutoApplySection";
 import { BuddySection } from "./components/BuddySection";
-import { CompanionSection } from "./components/CompanionSection";
 import { Ecosystem } from "./components/Ecosystem";
 import { FAQ } from "./components/FAQ";
 import { FinalCTA } from "./components/FinalCTA";
@@ -15,12 +13,7 @@ import { InterviewSection } from "./components/InterviewSection";
 import { Journey } from "./components/Journey";
 import { LinkedInSection } from "./components/LinkedInSection";
 import { Navbar } from "./components/Navbar";
-import { ContentPage } from "./components/pages/ContentPage";
-import { CreatorsPage } from "./components/pages/CreatorsPage";
-import { LinkedInPage } from "./components/pages/LinkedInPage";
-import { QuestionPage } from "./components/pages/QuestionPage";
-import { QuestionsPage } from "./components/pages/QuestionsPage";
-import { ReferralPage } from "./components/pages/ReferralPage";
+import { OfferBanner } from "./components/OfferBanner";
 import { Pricing } from "./components/Pricing";
 import { PrivacySection } from "./components/PrivacySection";
 import { QuestionsSection } from "./components/QuestionsSection";
@@ -29,6 +22,7 @@ import { ResumeSection } from "./components/ResumeSection";
 import { BoltDivider } from "./components/ui/BoltDivider";
 import { WhyAmigo } from "./components/WhyAmigo";
 import { useRoute } from "./hooks/useRoute";
+import { PAGES } from "./pages";
 import { useSeo } from "./seo/useSeo";
 
 export default function App({ path }: { path?: string }) {
@@ -36,6 +30,8 @@ export default function App({ path }: { path?: string }) {
   const routeKey =
     route.name === "question" ? `question/${route.slug}` : route.name === "content" ? `content${route.path}` : route.name;
   useSeo(route, routeKey);
+  // Loaded before the route is set: see src/pages.ts.
+  const { ContentPage, CreatorsPage, LinkedInPage, QuestionPage, QuestionsPage, ReferralPage } = PAGES;
 
   const activeHref =
     route.name === "questions" || route.name === "question"
@@ -62,12 +58,12 @@ export default function App({ path }: { path?: string }) {
         <Navbar activeHref={activeHref} />
         <main>
           {route.name === "home" && <Home />}
-          {route.name === "questions" && <QuestionsPage />}
-          {route.name === "question" && <QuestionPage key={route.slug} slug={route.slug} />}
-          {route.name === "creators" && <CreatorsPage />}
-          {route.name === "referral" && <ReferralPage />}
-          {route.name === "linkedin" && <LinkedInPage />}
-          {route.name === "content" && <ContentPage path={route.path} />}
+          {route.name === "questions" && QuestionsPage && <QuestionsPage />}
+          {route.name === "question" && QuestionPage && <QuestionPage key={route.slug} slug={route.slug} />}
+          {route.name === "creators" && CreatorsPage && <CreatorsPage />}
+          {route.name === "referral" && ReferralPage && <ReferralPage />}
+          {route.name === "linkedin" && LinkedInPage && <LinkedInPage />}
+          {route.name === "content" && ContentPage && <ContentPage path={route.path} />}
         </main>
         <Footer />
       </div>
@@ -78,7 +74,7 @@ export default function App({ path }: { path?: string }) {
 function Home() {
   return (
     <>
-      <AutoApplyAnnouncement />
+      <OfferBanner />
       <Hero />
       <Journey />
       <ResumeSection />
@@ -91,7 +87,6 @@ function Home() {
       <InterviewPartnerSection />
       <PrivacySection />
       <BuddySection />
-      <CompanionSection />
       <HowItWorks />
       <div className="bg-[linear-gradient(180deg,var(--color-amigo-surface),var(--c-card))]">
         <BoltDivider />

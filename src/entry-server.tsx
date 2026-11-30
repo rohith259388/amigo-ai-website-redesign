@@ -7,8 +7,13 @@ import { StrictMode } from "react";
 import { renderToString } from "react-dom/server";
 import App from "./App";
 import { type ContentData, primeContent } from "./content";
+import { loadPage } from "./pages";
 
 primeContent(Object.values(import.meta.glob<ContentData>("./content/pages/*.json", { eager: true, import: "default" })));
+
+/** Loads every page's code; call once before render. Not a top-level await: the page chunks import this module. */
+export const prepare = () =>
+  Promise.all((["content", "creators", "linkedin", "question", "questions", "referral"] as const).map(loadPage));
 
 export { CONTENT } from "./content";
 
