@@ -6,7 +6,8 @@
 import type { Route } from "@/hooks/useRoute";
 
 type Pages = Partial<
-  typeof import("./components/pages/ContentPage") &
+  typeof import("./components/pages/ContactPage") &
+    typeof import("./components/pages/ContentPage") &
     typeof import("./components/pages/CreatorsPage") &
     typeof import("./components/pages/LinkedInPage") &
     typeof import("./components/pages/QuestionPage") &
@@ -18,6 +19,7 @@ type Pages = Partial<
 export const PAGES: Pages = {};
 
 const LOADERS: Record<Exclude<Route["name"], "home">, () => Promise<Pages>> = {
+  contact: () => import("./components/pages/ContactPage"),
   content: () => import("./components/pages/ContentPage"),
   creators: () => import("./components/pages/CreatorsPage"),
   linkedin: () => import("./components/pages/LinkedInPage"),

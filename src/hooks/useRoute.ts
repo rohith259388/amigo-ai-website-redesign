@@ -9,6 +9,7 @@ export type Route =
   | { name: "creators" }
   | { name: "referral" }
   | { name: "linkedin" }
+  | { name: "contact" }
   | { name: "content"; path: string };
 
 /**
@@ -25,6 +26,7 @@ export function parsePath(pathname: string): Route {
   if (path === "/creators") return { name: "creators" };
   if (path === "/referral") return { name: "referral" };
   if (path === "/linkedin") return { name: "linkedin" };
+  if (path === "/contact") return { name: "contact" };
 
   const question = path.match(/^\/questions(?:\/([\w-]+))?$/);
   if (question) return question[1] ? { name: "question", slug: question[1] } : { name: "questions" };

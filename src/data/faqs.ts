@@ -90,3 +90,52 @@ export const REFERRAL_FAQS: Faq[] = [
     a: "Your partner dashboard shows clicks, sign-ups, conversions and earnings in real time, so you always know what's working.",
   },
 ];
+
+/** Contact page. Answers follow the docs (billing, subscription, terms) so the two never disagree. */
+export const CONTACT_FAQS: (Faq & { id: string })[] = [
+  {
+    id: "faq-what-to-include",
+    q: "What should I include in my message?",
+    a:
+      "The email on your account, what you were trying to do and what happened instead. For technical issues, add the meeting platform and your operating system; a screenshot helps too. Please don't send interview recordings or transcripts.",
+  },
+  {
+    id: "faq-refund",
+    q: "Can I get a refund?",
+    a:
+      "Unused minutes can be refunded within 30 days of purchase. Subscriptions are generally non-refundable, but we look at each request individually. Write to us with the email on your account and the date of the purchase.",
+  },
+  {
+    id: "faq-cancel",
+    q: "How do I cancel my Unlimited subscription?",
+    a:
+      "You can cancel any time from your account, and access continues until the end of the current billing period. Minute packs are separate from the subscription, so cancelling doesn't touch your minutes balance.",
+  },
+  {
+    id: "faq-invoice",
+    q: "Can I get an invoice for my purchase?",
+    a: "Yes. If you need a VAT invoice or a different billing address, email us with your request and we'll send an updated invoice.",
+  },
+  {
+    id: "faq-delete",
+    q: "How do I delete my account?",
+    a:
+      "Email us from the address on your account. Deletion is permanent: your session history, profiles and any remaining minutes are removed, so ask for a refund on unused minutes first if you want one.",
+  },
+  {
+    id: "faq-mobile",
+    q: "Does Amigo work on mobile?",
+    a: "Not at the moment. Amigo is a desktop app for Windows and macOS.",
+  },
+  {
+    id: "faq-partnerships",
+    q: "I'm a creator or a company. Who do I talk to?",
+    a:
+      "Choose “Partnerships” in the form and tell us about your channel or team. Creators can also join the Creator program, and anyone can earn commission through the Referral program.",
+  },
+  {
+    id: "faq-feature",
+    q: "Can I report a bug or request a feature?",
+    a: "Yes, please do. Pick “Technical issue” for bugs or “Something else” for ideas, and describe what you saw or what you wish existed.",
+  },
+];

@@ -13,7 +13,7 @@ primeContent(Object.values(import.meta.glob<ContentData>("./content/pages/*.json
 
 /** Loads every page's code; call once before render. Not a top-level await: the page chunks import this module. */
 export const prepare = () =>
-  Promise.all((["content", "creators", "linkedin", "question", "questions", "referral"] as const).map(loadPage));
+  Promise.all((["contact", "content", "creators", "linkedin", "question", "questions", "referral"] as const).map(loadPage));
 
 export { CONTENT } from "./content";
 

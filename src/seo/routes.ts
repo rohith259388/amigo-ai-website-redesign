@@ -8,7 +8,7 @@
  */
 
 import { contentFor } from "@/content";
-import { HOME_FAQS, LINKEDIN_FAQS, REFERRAL_FAQS } from "@/data/faqs";
+import { CONTACT_FAQS, HOME_FAQS, LINKEDIN_FAQS, REFERRAL_FAQS } from "@/data/faqs";
 import { MINUTE_PLANS, MONTHLY_PRICE } from "@/data/plans";
 import { QUESTIONS } from "@/data/questions";
 import type { Route } from "@/hooks/useRoute";
@@ -180,6 +180,24 @@ export function seoForRoute(route: Route): SeoMeta {
           "Refer Amigo and earn lifetime commission on every purchase your referrals make. Free to join, and your referrals get a discount.",
         path: "/referral",
         jsonLd: [faqPage(REFERRAL_FAQS)],
+      };
+
+    case "contact":
+      return {
+        title: "Contact Amigo: Support, Billing and Partnerships",
+        description:
+          "Email the Amigo team about the app, your account, billing and refunds, or credits for your team. One inbox for every question: support@amigohelp.ai.",
+        path: "/contact",
+        jsonLd: [
+          {
+            "@context": "https://schema.org",
+            "@type": "ContactPage",
+            name: "Contact Amigo",
+            url: urlFor("/contact"),
+          },
+          faqPage(CONTACT_FAQS),
+          breadcrumbs([{ name: "Contact", path: "/contact" }]),
+        ],
       };
 
     case "creators":

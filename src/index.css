@@ -450,6 +450,19 @@
 
 /* Body copy of the imported blog, docs, comparison and pricing pages (plain HTML, no classes of its own). */
 @layer components {
+  /* Thin gradient border for cards (contact form). Sits inside a positioned, rounded parent. */
+  .gradient-ring {
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, rgba(183, 142, 255, 0.55), transparent 40%, transparent 60%, rgba(108, 43, 217, 0.55));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+  }
   .prose-amigo { font-size: 17px; line-height: 1.75; color: color-mix(in srgb, var(--color-amigo-dark) 80%, transparent); overflow-wrap: anywhere; }
   .prose-amigo > * + *, .prose-amigo section > * + *, .prose-amigo .card > * + * { margin-top: 1.1em; }
   .prose-amigo section + section { margin-top: 3.5em; }

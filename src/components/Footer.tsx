@@ -31,7 +31,7 @@ const RESOURCES = [
   { label: "Docs", href: "/docs/" },
 ];
 
-const COMPANY = [{ label: "Contact", href: "mailto:support@amigohelp.ai" }];
+const COMPANY = [{ label: "Contact", href: "/contact/" }];
 
 const LEGAL = [
   { label: "Privacy", href: "/docs/privacy-policy/" },

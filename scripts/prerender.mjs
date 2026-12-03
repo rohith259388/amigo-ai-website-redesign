@@ -65,6 +65,7 @@ const routes = [
   { name: "linkedin" },
   { name: "referral" },
   { name: "creators" },
+  { name: "contact" },
   ...QUESTIONS.map((q) => ({ name: "question", slug: q.slug })),
   ...CONTENT.map((page) => ({ name: "content", path: page.path })),
 ];

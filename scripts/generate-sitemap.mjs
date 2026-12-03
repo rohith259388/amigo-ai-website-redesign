@@ -37,6 +37,7 @@ const urls = [
   { path: "/linkedin/", priority: "0.8" },
   { path: "/referral/", priority: "0.6" },
   { path: "/creators/", priority: "0.6" },
+  { path: "/contact/", priority: "0.5" },
   ...questions.map((q) => ({ path: `/questions/${q.slug}/`, priority: "0.7", lastmod: isoDate(q.date) })),
   ...content.map((page) => ({ path: `${page.path}/`, priority: page.path.split("/").length > 2 ? "0.6" : "0.8", lastmod: page.lastmod })),
 ];
@@ -76,6 +77,7 @@ const llms = [
     link("LinkedIn profile score", "/linkedin/"),
     link("Referral program", "/referral/"),
     link("Creator program", "/creators/"),
+    link("Contact", "/contact/"),
   ]),
   ...[["pricing", "Pricing"], ["docs", "Docs"], ["compare", "Comparisons"], ["blog", "Blog"]].map(([name, title]) =>
     group(title, section(name).map((page) => link(page.h1, `${page.path}/`, page.description))),

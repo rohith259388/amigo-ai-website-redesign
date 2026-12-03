@@ -31,7 +31,7 @@ export default function App({ path }: { path?: string }) {
     route.name === "question" ? `question/${route.slug}` : route.name === "content" ? `content${route.path}` : route.name;
   useSeo(route, routeKey);
   // Loaded before the route is set: see src/pages.ts.
-  const { ContentPage, CreatorsPage, LinkedInPage, QuestionPage, QuestionsPage, ReferralPage } = PAGES;
+  const { ContactPage, ContentPage, CreatorsPage, LinkedInPage, QuestionPage, QuestionsPage, ReferralPage } = PAGES;
 
   const activeHref =
     route.name === "questions" || route.name === "question"
@@ -68,6 +68,7 @@ export default function App({ path }: { path?: string }) {
           {route.name === "creators" && CreatorsPage && <CreatorsPage />}
           {route.name === "referral" && ReferralPage && <ReferralPage />}
           {route.name === "linkedin" && LinkedInPage && <LinkedInPage />}
+          {route.name === "contact" && ContactPage && <ContactPage />}
           {route.name === "content" && ContentPage && <ContentPage path={route.path} />}
         </main>
         <Footer />
